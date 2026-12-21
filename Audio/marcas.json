@@ -1,0 +1,582 @@
+[
+ {
+  "texto": "Perdiste",
+  "ini": 0.0,
+  "fin": 0.36
+ },
+ {
+  "texto": "tu",
+  "ini": 0.36,
+  "fin": 0.58
+ },
+ {
+  "texto": "casa",
+  "ini": 0.58,
+  "fin": 0.76
+ },
+ {
+  "texto": "de",
+  "ini": 0.76,
+  "fin": 0.92
+ },
+ {
+  "texto": "Minecraft",
+  "ini": 0.92,
+  "fin": 1.18
+ },
+ {
+  "texto": "por",
+  "ini": 1.18,
+  "fin": 1.46
+ },
+ {
+  "texto": "un",
+  "ini": 1.46,
+  "fin": 1.62
+ },
+ {
+  "texto": "cerdo.",
+  "ini": 1.62,
+  "fin": 1.92
+ },
+ {
+  "texto": "En",
+  "ini": 2.06,
+  "fin": 2.18
+ },
+ {
+  "texto": "2009,",
+  "ini": 2.18,
+  "fin": 2.64
+ },
+ {
+  "texto": "Notch",
+  "ini": 2.98,
+  "fin": 3.2
+ },
+ {
+  "texto": "cruzó",
+  "ini": 3.2,
+  "fin": 3.44
+ },
+ {
+  "texto": "2",
+  "ini": 3.44,
+  "fin": 3.6
+ },
+ {
+  "texto": "medidas,",
+  "ini": 3.6,
+  "fin": 3.92
+ },
+ {
+  "texto": "pero",
+  "ini": 4.08,
+  "fin": 4.22
+ },
+ {
+  "texto": "nunca",
+  "ini": 4.22,
+  "fin": 4.46
+ },
+ {
+  "texto": "borró",
+  "ini": 4.46,
+  "fin": 4.8
+ },
+ {
+  "texto": "el",
+  "ini": 4.8,
+  "fin": 4.92
+ },
+ {
+  "texto": "error.",
+  "ini": 4.92,
+  "fin": 5.1
+ },
+ {
+  "texto": "¿Qué",
+  "ini": 5.4,
+  "fin": 5.5
+ },
+ {
+  "texto": "pasó?",
+  "ini": 5.5,
+  "fin": 5.72
+ },
+ {
+  "texto": "Iba",
+  "ini": 6.02,
+  "fin": 6.22
+ },
+ {
+  "texto": "a",
+  "ini": 6.22,
+  "fin": 6.28
+ },
+ {
+  "texto": "ser",
+  "ini": 6.28,
+  "fin": 6.36
+ },
+ {
+  "texto": "un",
+  "ini": 6.36,
+  "fin": 6.52
+ },
+ {
+  "texto": "cerdo,",
+  "ini": 6.52,
+  "fin": 6.84
+ },
+ {
+  "texto": "pero",
+  "ini": 6.94,
+  "fin": 7.08
+ },
+ {
+  "texto": "puso",
+  "ini": 7.08,
+  "fin": 7.34
+ },
+ {
+  "texto": "el",
+  "ini": 7.34,
+  "fin": 7.46
+ },
+ {
+  "texto": "alto",
+  "ini": 7.46,
+  "fin": 7.64
+ },
+ {
+  "texto": "donde",
+  "ini": 7.64,
+  "fin": 7.86
+ },
+ {
+  "texto": "iba",
+  "ini": 7.86,
+  "fin": 8.08
+ },
+ {
+  "texto": "el",
+  "ini": 8.08,
+  "fin": 8.2
+ },
+ {
+  "texto": "largo.",
+  "ini": 8.2,
+  "fin": 8.42
+ },
+ {
+  "texto": "Y",
+  "ini": 8.66,
+  "fin": 8.72
+ },
+ {
+  "texto": "apareció",
+  "ini": 8.72,
+  "fin": 9.12
+ },
+ {
+  "texto": "un",
+  "ini": 9.12,
+  "fin": 9.24
+ },
+ {
+  "texto": "bicho",
+  "ini": 9.24,
+  "fin": 9.4
+ },
+ {
+  "texto": "rarísimo:",
+  "ini": 9.4,
+  "fin": 9.88
+ },
+ {
+  "texto": "el",
+  "ini": 10.16,
+  "fin": 10.26
+ },
+ {
+  "texto": "creeper.",
+  "ini": 10.26,
+  "fin": 10.7
+ },
+ {
+  "texto": "Le",
+  "ini": 10.8,
+  "fin": 10.86
+ },
+ {
+  "texto": "cambió",
+  "ini": 10.86,
+  "fin": 11.16
+ },
+ {
+  "texto": "la",
+  "ini": 11.16,
+  "fin": 11.26
+ },
+ {
+  "texto": "piel",
+  "ini": 11.26,
+  "fin": 11.46
+ },
+ {
+  "texto": "y",
+  "ini": 11.46,
+  "fin": 11.72
+ },
+ {
+  "texto": "lo",
+  "ini": 11.72,
+  "fin": 11.82
+ },
+ {
+  "texto": "soltó",
+  "ini": 11.82,
+  "fin": 12.14
+ },
+ {
+  "texto": "en",
+  "ini": 12.14,
+  "fin": 12.24
+ },
+ {
+  "texto": "tu",
+  "ini": 12.24,
+  "fin": 12.36
+ },
+ {
+  "texto": "mundo.",
+  "ini": 12.36,
+  "fin": 12.62
+ },
+ {
+  "texto": "Pero",
+  "ini": 13.12,
+  "fin": 13.42
+ },
+ {
+  "texto": "casi",
+  "ini": 13.42,
+  "fin": 13.66
+ },
+ {
+  "texto": "no",
+  "ini": 13.66,
+  "fin": 13.88
+ },
+ {
+  "texto": "daba",
+  "ini": 13.88,
+  "fin": 14.06
+ },
+ {
+  "texto": "miedo:",
+  "ini": 14.06,
+  "fin": 14.3
+ },
+ {
+  "texto": "corría",
+  "ini": 14.58,
+  "fin": 14.84
+ },
+ {
+  "texto": "hacia",
+  "ini": 14.84,
+  "fin": 15.0
+ },
+ {
+  "texto": "ti",
+  "ini": 15.0,
+  "fin": 15.2
+ },
+ {
+  "texto": "como",
+  "ini": 15.2,
+  "fin": 15.38
+ },
+ {
+  "texto": "un",
+  "ini": 15.38,
+  "fin": 15.52
+ },
+ {
+  "texto": "zombi,",
+  "ini": 15.52,
+  "fin": 15.88
+ },
+ {
+  "texto": "y",
+  "ini": 16.0,
+  "fin": 16.06
+ },
+ {
+  "texto": "solo",
+  "ini": 16.06,
+  "fin": 16.2
+ },
+ {
+  "texto": "explotaba",
+  "ini": 16.2,
+  "fin": 16.72
+ },
+ {
+  "texto": "si",
+  "ini": 16.72,
+  "fin": 16.86
+ },
+ {
+  "texto": "lo",
+  "ini": 16.86,
+  "fin": 16.98
+ },
+ {
+  "texto": "matabas.",
+  "ini": 16.98,
+  "fin": 17.46
+ },
+ {
+  "texto": "A",
+  "ini": 17.58,
+  "fin": 17.7
+ },
+ {
+  "texto": "Notch",
+  "ini": 17.7,
+  "fin": 17.96
+ },
+ {
+  "texto": "le",
+  "ini": 17.96,
+  "fin": 18.06
+ },
+ {
+  "texto": "pareció",
+  "ini": 18.06,
+  "fin": 18.4
+ },
+ {
+  "texto": "poco.",
+  "ini": 18.4,
+  "fin": 18.68
+ },
+ {
+  "texto": "Así",
+  "ini": 18.88,
+  "fin": 19.08
+ },
+ {
+  "texto": "que",
+  "ini": 19.08,
+  "fin": 19.22
+ },
+ {
+  "texto": "le",
+  "ini": 19.22,
+  "fin": 19.32
+ },
+ {
+  "texto": "dio",
+  "ini": 19.32,
+  "fin": 19.46
+ },
+ {
+  "texto": "la",
+  "ini": 19.46,
+  "fin": 19.58
+ },
+ {
+  "texto": "vuelta:",
+  "ini": 19.58,
+  "fin": 19.82
+ },
+ {
+  "texto": "ahora",
+  "ini": 20.12,
+  "fin": 20.34
+ },
+ {
+  "texto": "se",
+  "ini": 20.34,
+  "fin": 20.5
+ },
+ {
+  "texto": "acerca",
+  "ini": 20.5,
+  "fin": 20.8
+ },
+ {
+  "texto": "sin",
+  "ini": 20.8,
+  "fin": 20.98
+ },
+ {
+  "texto": "hacer",
+  "ini": 20.98,
+  "fin": 21.18
+ },
+ {
+  "texto": "ruido,",
+  "ini": 21.18,
+  "fin": 21.5
+ },
+ {
+  "texto": "espera",
+  "ini": 21.7,
+  "fin": 22.04
+ },
+ {
+  "texto": "a",
+  "ini": 22.04,
+  "fin": 22.12
+ },
+ {
+  "texto": "tenerte",
+  "ini": 22.12,
+  "fin": 22.38
+ },
+ {
+  "texto": "al",
+  "ini": 22.38,
+  "fin": 22.54
+ },
+ {
+  "texto": "lado,",
+  "ini": 22.54,
+  "fin": 22.72
+ },
+ {
+  "texto": "y",
+  "ini": 22.94,
+  "fin": 22.96
+ },
+ {
+  "texto": "explota",
+  "ini": 22.96,
+  "fin": 23.34
+ },
+ {
+  "texto": "justo",
+  "ini": 23.34,
+  "fin": 23.6
+ },
+ {
+  "texto": "cuando",
+  "ini": 23.6,
+  "fin": 23.9
+ },
+ {
+  "texto": "terminas",
+  "ini": 23.9,
+  "fin": 24.38
+ },
+ {
+  "texto": "tu",
+  "ini": 24.38,
+  "fin": 24.52
+ },
+ {
+  "texto": "casa.",
+  "ini": 24.52,
+  "fin": 24.74
+ },
+ {
+  "texto": "¿Y",
+  "ini": 25.0,
+  "fin": 25.12
+ },
+ {
+  "texto": "sabes",
+  "ini": 25.12,
+  "fin": 25.3
+ },
+ {
+  "texto": "qué",
+  "ini": 25.3,
+  "fin": 25.5
+ },
+ {
+  "texto": "es",
+  "ini": 25.5,
+  "fin": 25.6
+ },
+ {
+  "texto": "lo",
+  "ini": 25.6,
+  "fin": 25.7
+ },
+ {
+  "texto": "peor?",
+  "ini": 25.7,
+  "fin": 25.98
+ },
+ {
+  "texto": "Que",
+  "ini": 26.14,
+  "fin": 26.2
+ },
+ {
+  "texto": "no",
+  "ini": 26.2,
+  "fin": 26.34
+ },
+ {
+  "texto": "la",
+  "ini": 26.34,
+  "fin": 26.44
+ },
+ {
+  "texto": "voló",
+  "ini": 26.44,
+  "fin": 26.7
+ },
+ {
+  "texto": "un",
+  "ini": 26.7,
+  "fin": 26.8
+ },
+ {
+  "texto": "monstruo.",
+  "ini": 26.8,
+  "fin": 27.58
+ },
+ {
+  "texto": "La",
+  "ini": 27.58,
+  "fin": 27.82
+ },
+ {
+  "texto": "voló",
+  "ini": 27.82,
+  "fin": 28.08
+ },
+ {
+  "texto": "un",
+  "ini": 28.08,
+  "fin": 28.16
+ },
+ {
+  "texto": "cerdo",
+  "ini": 28.16,
+  "fin": 28.44
+ },
+ {
+  "texto": "que",
+  "ini": 28.44,
+  "fin": 28.56
+ },
+ {
+  "texto": "salió",
+  "ini": 28.56,
+  "fin": 28.86
+ },
+ {
+  "texto": "mal.",
+  "ini": 28.86,
+  "fin": 29.02
+ }
+]
