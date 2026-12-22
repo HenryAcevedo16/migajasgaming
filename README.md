@@ -1,5 +1,7 @@
 ﻿# MigajasGaming
 
+**¿Vas a continuar el proyecto? Empieza por [AGENTS.md](AGENTS.md):** explica cómo hacemos los Shorts y los vídeos largos, las reglas y el estado actual. Este archivo guarda los detalles del episodio 1.
+
 ## Episodio 1 · Paso del Cobre
 
 - [Vídeo y miniatura](Episodio01/Entrega/) para publicar.
@@ -10,6 +12,8 @@
 - Guion contiene el texto aprobado. Audio guarda la toma original de Fish, las marcas locales, la voz procesada y los efectos. Remotion/public guarda la mezcla final y las imágenes que usa el vídeo.
 
 ## Episodio 2
+
+El episodio 2 trata del mundo de Herobrine y sigue el método de la sección 9 de [AGENTS.md](AGENTS.md). Los pasos de abajo eran el plan anterior, para continuar la historia del Oeste.
 
 1. Trabaja en Episodio02. Empieza por Guion/guion.txt y define las escenas antes de generar la toma.
 2. Reutiliza los modelos de Biblioteca/Blender. Paso_del_Cobre_Eevee contiene el pueblo, Paso_del_Cobre_Vaquero añade al protagonista y Forajidos incluye los personajes secundarios y la utilería. Guarda una copia del set elegido en Episodio02/Blender antes de editar. Biblioteca/Planos permite revisar los encuadres y las poses.

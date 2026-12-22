@@ -1,6 +1,6 @@
 # Guía para la IA que continúe MigajasGaming
 
-Lee este archivo entero antes de tocar nada. Cubre los **Shorts animados** (`Shorts/`). Los episodios largos están explicados en `README.md`.
+Lee este archivo entero antes de tocar nada. Los **Shorts animados** (`Shorts/`) se hacen con las secciones 4 a 6; los **vídeos largos** (`EpisodioNN/`), con las mismas reglas y los cambios de la sección 9. `README.md` explica el episodio 1, que se hizo con otro método.
 
 ## 1. El proyecto
 
@@ -9,7 +9,29 @@ Lee este archivo entero antes de tocar nada. Cubre los **Shorts animados** (`Sho
 - **Hechos:**
   - `Shorts/Creeper`: el creeper iba a ser un cerdo.
   - `Shorts/Herobrine`: el engaño de 2010. Es la **plantilla** para el siguiente: tiene el flujo más completo.
+  - `Ghast`: el sonido del ghast es un gato. Solo está en GitHub, no en `E:\migajas\Shorts`.
 - **La persona decide y publica.** Tú preparas los archivos; no subes nada a YouTube.
+
+### Cómo se hace un vídeo, de principio a fin
+
+La **voz manda sobre todo lo demás**: primero se graba y después se anima encima, palabra por palabra.
+
+| Orden | Qué se hace | Qué sale | Quién decide |
+|---|---|---|---|
+| 1 | Tema, datos comprobados, gancho y guion con nota | `guion.txt` | **La persona aprueba el guion** |
+| 2 | Voz sintética y el segundo exacto de cada palabra | `voz.wav`, `palabras.json` | |
+| 3 | Escena de Blender escrita con Python: planos y movimientos atados a las palabras | `.blend` | Avisar antes de empezar |
+| 4 | Muestras sueltas, revisión con la vista y render | `Render/f_0001.png`... | |
+| 5 | Zooms e interferencias con Remotion | `efectos.mp4` | |
+| 6 | Sonidos, música, mezcla y subtítulos con `montar.py` | MP4 final | |
+| 7 | Miniatura, título, descripción y etiquetas | `Entrega/` | |
+| 8 | Comprobaciones de la sección 5 | | **La persona lo ve, lo aprueba y lo publica** |
+
+Consecuencias prácticas:
+
+- Si cambia una palabra del guion, cambian la voz, los tiempos, la animación y los subtítulos. Por eso el guion se aprueba antes.
+- Los archivos generados no se retocan a mano. Se cambia el script y se vuelve a ejecutar.
+- Para empezar un Short, copia el último terminado y cambia lo propio de su historia. No escribas el sistema de cero.
 
 ## 2. Reglas
 
@@ -51,6 +73,8 @@ Lee este archivo entero antes de tocar nada. Cubre los **Shorts animados** (`Sho
 migajas/
   Biblioteca/Sonidos/     efectos CC0 y FUENTES.txt
   Fabrica/voz.py          funciones de voz que usa narrar.py
+  Episodio01/             primer episodio (Oeste), con otro método: ver README.md
+  Episodio02/Guion/       vídeo largo en curso: guion con escenas y guion.txt
   Shorts/Creeper/         además contiene piezas que Herobrine reutiliza: NO la muevas ni la borres
   Shorts/Herobrine/
     guion.txt             texto exacto que lee la voz
@@ -65,6 +89,8 @@ migajas/
 ```
 
 `Herobrine/Scripts/escena.py` lee y ejecuta la primera parte de `Creeper/Scripts/escena.py`, hasta la línea que empieza por `X = [i * 60`. Si cambias algo ahí, afecta a los dos Shorts.
+
+**Si trabajas desde una copia de GitHub:** el Creeper está en la raíz, no en `Shorts/Creeper`, y Herobrine no encontrará sus piezas. Copia la carpeta `Scripts/` de la raíz a `Shorts/Creeper/Scripts/` antes de ejecutar nada. El Ghast sí está preparado para la estructura de GitHub. Es una variante más simple, sin Remotion y con los sonidos creados en `montar.py`; para el siguiente Short, sigue usando Herobrine como plantilla.
 
 **Programas:** Blender 5.3 (`E:\New Folder\blender.exe`), Python con `numpy`, `Pillow` y `faster_whisper`, ffmpeg y Node.
 
@@ -204,9 +230,44 @@ ffmpeg -hide_banner -nostats -i Entrega\Herobrine_Short.mp4 -vn -af ebur128=peak
 | `t("palabra")` falla | La palabra debe ir en minúsculas y como aparece en `palabras.json`; revisa también el número de repetición |
 | El vídeo pesa más de unos 30 MB y no llega al chat del móvil | Envía la copia `_movil` |
 
-## 8. Estado a 21-12-2026
+## 8. Estado a 22-12-2026
 
 - **Creeper:** terminado.
 - **Herobrine:** terminado y aprobado (versión 4 con los efectos más bajos). El vídeo bueno es el de `Entrega`; `Version4` guarda el anterior, con los efectos altos.
+- **Ghast:** terminado y subido a GitHub.
+- **Episodio 2 (vídeo largo):** guion escrito, «El mundo de Herobrine existe». Falta que la persona confirme el guion. No hay voz, escena ni montaje.
 - **GitHub (22-12-2026):** el proyecto está subido a https://github.com/HenryAcevedo16/migajasgaming, que es **público**. Allí el Creeper está en la raíz, el Ghast en `Ghast/` y lo demás con las mismas carpetas que en el PC. No se suben `Render`, `node_modules`, los fotogramas de `Episodio01/Remotion/public/planos`, los zips ni archivos de más de 100 MB. En el PC, solo `Shorts/Creeper` es un repositorio de Git y va por detrás de GitHub: para subir algo, usa una copia aparte del repositorio. Los `.blend` guardan el nombre de usuario de Windows: quítalo de la copia antes de subirla.
 - **Siguiente Short:** sin tema elegido.
+
+## 9. Vídeos largos
+
+**Este método está decidido, pero todavía no se ha terminado ningún vídeo con él.** Corrige esta sección con lo que se aprenda en el episodio 2.
+
+### Formato
+- De 8 a 10 minutos, horizontal, 1920x1080 y 30 fps. Mismo estilo oscuro de cubos y misma voz que los Shorts.
+- Dividido en capítulos. Cada uno contesta una pregunta y abre la siguiente.
+- De 5 a 6 escenarios que se reutilizan con otra luz, cámara u objetos.
+
+### Guion
+- El original es `EpisodioNN/Guion/Guion_y_escenas.md`: las líneas con `>` son lo que se ve y el resto lo dice la voz. Al final, tras `---`, van las fuentes.
+- `guion.txt` contiene solo lo que dice la voz. Si cambias el `.md`, actualízalo también.
+- Usa `nota.py` solo para el gancho. La nota de `--guion` está pensada para 30 segundos y no sirve aquí.
+- Calcula entre 150 palabras por minuto y las 206 del Short de Herobrine. La duración real se sabe al tener la voz.
+
+### Orden de trabajo
+1. La persona aprueba el guion.
+2. Voz **por capítulos**, para poder repetir uno sin rehacer todo. Antes, comprueba el coste y pide permiso.
+3. **Piloto:** el primer minuto terminado del todo, con voz, animación, sonido y subtítulos. La persona lo ve y lo aprueba antes de seguir.
+4. El resto de capítulos, uno a uno.
+5. Unión, volumen final, miniatura horizontal y textos.
+6. De 2 a 3 Shorts sacados del vídeo.
+
+### Qué hay que adaptar de los scripts de Herobrine
+Están hechos para 30 segundos en vertical:
+
+- `narrar.py`: lee un solo `guion.txt` y guarda una sola toma.
+- `escena.py`, `montar.py`, `miniatura.py` e `index.jsx`: tamaño de imagen, posición de los subtítulos y los 900 fotogramas fijos.
+- Rutas: `../../Fabrica` y `../Creeper` cuentan carpetas desde `Shorts/Nombre`.
+- Comprobaciones de la sección 5: cambian el tamaño, la duración y el número de fotogramas.
+
+Al ritmo de la sección 4, 8 minutos son unos 14.400 fotogramas: cerca de hora y media de render, o más si la escena es pesada.
