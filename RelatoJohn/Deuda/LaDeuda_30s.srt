@@ -1,0 +1,55 @@
+﻿1
+00:00:00,000 --> 00:00:01,300
+Tienes doce años.
+
+2
+00:00:01,300 --> 00:00:02,940
+Te atraparon robando.
+
+3
+00:00:02,940 --> 00:00:04,670
+La cuerda ya está lista.
+
+4
+00:00:04,670 --> 00:00:07,530
+Un solo hombre se mete para salvarte.
+
+5
+00:00:07,530 --> 00:00:09,490
+Se llama Dutch van der Linde.
+
+6
+00:00:09,490 --> 00:00:11,930
+Te da de comer y te cría como a un hijo.
+
+7
+00:00:11,930 --> 00:00:14,360
+Veintiséis años después,
+
+8
+00:00:14,360 --> 00:00:16,630
+unos agentes se llevan a tu esposa
+
+9
+00:00:16,630 --> 00:00:17,900
+y a tu hijo.
+
+10
+00:00:17,900 --> 00:00:19,970
+Si quieres volver a verlos,
+
+11
+00:00:19,970 --> 00:00:22,290
+tendrás que salir a cazar
+
+12
+00:00:22,290 --> 00:00:25,030
+a los mismos que te criaron.
+
+13
+00:00:25,030 --> 00:00:27,530
+¿Y el último nombre de la lista?
+
+14
+00:00:27,530 --> 00:00:30,000
+Ese ya te lo sabes.
