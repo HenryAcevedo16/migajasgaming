@@ -1,0 +1,517 @@
+[
+ {
+  "texto": "Tu",
+  "ini": 0.0,
+  "fin": 0.14
+ },
+ {
+  "texto": "Minecraft",
+  "ini": 0.14,
+  "fin": 0.4
+ },
+ {
+  "texto": "nunca",
+  "ini": 0.4,
+  "fin": 0.76
+ },
+ {
+  "texto": "tuvo",
+  "ini": 0.76,
+  "fin": 1.18
+ },
+ {
+  "texto": "a",
+  "ini": 1.18,
+  "fin": 1.18
+ },
+ {
+  "texto": "Herobrine,",
+  "ini": 1.18,
+  "fin": 1.52
+ },
+ {
+  "texto": "pero",
+  "ini": 1.72,
+  "fin": 1.88
+ },
+ {
+  "texto": "en",
+  "ini": 1.88,
+  "fin": 2.0
+ },
+ {
+  "texto": "2011",
+  "ini": 2.0,
+  "fin": 2.48
+ },
+ {
+  "texto": "la",
+  "ini": 2.48,
+  "fin": 2.84
+ },
+ {
+  "texto": "versión",
+  "ini": 2.84,
+  "fin": 3.1
+ },
+ {
+  "texto": "1.6.6",
+  "ini": 3.1,
+  "fin": 4.46
+ },
+ {
+  "texto": "borró",
+  "ini": 4.46,
+  "fin": 4.9
+ },
+ {
+  "texto": "a",
+  "ini": 4.9,
+  "fin": 5.02
+ },
+ {
+  "texto": "ese",
+  "ini": 5.02,
+  "fin": 5.16
+ },
+ {
+  "texto": "muerto",
+  "ini": 5.16,
+  "fin": 5.46
+ },
+ {
+  "texto": "de",
+  "ini": 5.46,
+  "fin": 5.64
+ },
+ {
+  "texto": "tu",
+  "ini": 5.64,
+  "fin": 5.78
+ },
+ {
+  "texto": "juego.",
+  "ini": 5.78,
+  "fin": 6.02
+ },
+ {
+  "texto": "¿Cómo",
+  "ini": 6.2,
+  "fin": 6.4
+ },
+ {
+  "texto": "y",
+  "ini": 6.4,
+  "fin": 6.56
+ },
+ {
+  "texto": "por",
+  "ini": 6.56,
+  "fin": 6.72
+ },
+ {
+  "texto": "qué?",
+  "ini": 6.72,
+  "fin": 6.9
+ },
+ {
+  "texto": "La",
+  "ini": 7.14,
+  "fin": 7.28
+ },
+ {
+  "texto": "leyenda:",
+  "ini": 7.28,
+  "fin": 7.7
+ },
+ {
+  "texto": "ojos",
+  "ini": 7.96,
+  "fin": 8.2
+ },
+ {
+  "texto": "blancos,",
+  "ini": 8.2,
+  "fin": 8.66
+ },
+ {
+  "texto": "y",
+  "ini": 8.76,
+  "fin": 8.92
+ },
+ {
+  "texto": "era",
+  "ini": 8.92,
+  "fin": 9.02
+ },
+ {
+  "texto": "el",
+  "ini": 9.02,
+  "fin": 9.14
+ },
+ {
+  "texto": "hermano",
+  "ini": 9.14,
+  "fin": 9.46
+ },
+ {
+  "texto": "muerto",
+  "ini": 9.46,
+  "fin": 9.74
+ },
+ {
+  "texto": "de",
+  "ini": 9.74,
+  "fin": 9.88
+ },
+ {
+  "texto": "Notch.",
+  "ini": 9.88,
+  "fin": 10.24
+ },
+ {
+  "texto": "Pero",
+  "ini": 10.3,
+  "fin": 10.46
+ },
+ {
+  "texto": "Notch",
+  "ini": 10.46,
+  "fin": 10.86
+ },
+ {
+  "texto": "nunca",
+  "ini": 10.86,
+  "fin": 11.08
+ },
+ {
+  "texto": "tuvo",
+  "ini": 11.08,
+  "fin": 11.48
+ },
+ {
+  "texto": "un",
+  "ini": 11.48,
+  "fin": 11.6
+ },
+ {
+  "texto": "hermano",
+  "ini": 11.6,
+  "fin": 11.94
+ },
+ {
+  "texto": "muerto.",
+  "ini": 11.94,
+  "fin": 12.26
+ },
+ {
+  "texto": "En",
+  "ini": 12.8,
+  "fin": 12.98
+ },
+ {
+  "texto": "2010,",
+  "ini": 12.98,
+  "fin": 13.52
+ },
+ {
+  "texto": "el",
+  "ini": 13.8,
+  "fin": 13.88
+ },
+ {
+  "texto": "streamer",
+  "ini": 13.88,
+  "fin": 14.28
+ },
+ {
+  "texto": "Copeland",
+  "ini": 14.28,
+  "fin": 14.58
+ },
+ {
+  "texto": "cambió",
+  "ini": 14.58,
+  "fin": 14.92
+ },
+ {
+  "texto": "la",
+  "ini": 14.92,
+  "fin": 15.02
+ },
+ {
+  "texto": "textura",
+  "ini": 15.02,
+  "fin": 15.42
+ },
+ {
+  "texto": "de",
+  "ini": 15.42,
+  "fin": 15.54
+ },
+ {
+  "texto": "un",
+  "ini": 15.54,
+  "fin": 15.64
+ },
+ {
+  "texto": "cuadro,",
+  "ini": 15.64,
+  "fin": 15.98
+ },
+ {
+  "texto": "entró",
+  "ini": 16.16,
+  "fin": 16.42
+ },
+ {
+  "texto": "a",
+  "ini": 16.42,
+  "fin": 16.5
+ },
+ {
+  "texto": "una",
+  "ini": 16.5,
+  "fin": 16.6
+ },
+ {
+  "texto": "habitación",
+  "ini": 16.6,
+  "fin": 17.02
+ },
+ {
+  "texto": "y",
+  "ini": 17.02,
+  "fin": 17.16
+ },
+ {
+  "texto": "gritó.",
+  "ini": 17.16,
+  "fin": 17.5
+ },
+ {
+  "texto": "Juraban",
+  "ini": 17.68,
+  "fin": 18.0
+ },
+ {
+  "texto": "que",
+  "ini": 18.0,
+  "fin": 18.16
+ },
+ {
+  "texto": "era",
+  "ini": 18.16,
+  "fin": 18.28
+ },
+ {
+  "texto": "real,",
+  "ini": 18.28,
+  "fin": 18.56
+ },
+ {
+  "texto": "pero",
+  "ini": 18.74,
+  "fin": 18.9
+ },
+ {
+  "texto": "en",
+  "ini": 18.9,
+  "fin": 19.02
+ },
+ {
+  "texto": "el",
+  "ini": 19.02,
+  "fin": 19.14
+ },
+ {
+  "texto": "código",
+  "ini": 19.14,
+  "fin": 19.36
+ },
+ {
+  "texto": "del",
+  "ini": 19.36,
+  "fin": 19.56
+ },
+ {
+  "texto": "juego",
+  "ini": 19.56,
+  "fin": 19.76
+ },
+ {
+  "texto": "nunca",
+  "ini": 19.76,
+  "fin": 19.98
+ },
+ {
+  "texto": "existió.",
+  "ini": 19.98,
+  "fin": 20.56
+ },
+ {
+  "texto": "Lo",
+  "ini": 20.8,
+  "fin": 20.96
+ },
+ {
+  "texto": "raro:",
+  "ini": 20.96,
+  "fin": 21.24
+ },
+ {
+  "texto": "las",
+  "ini": 21.44,
+  "fin": 21.56
+ },
+ {
+  "texto": "notas",
+  "ini": 21.56,
+  "fin": 21.9
+ },
+ {
+  "texto": "de",
+  "ini": 21.9,
+  "fin": 22.0
+ },
+ {
+  "texto": "la",
+  "ini": 22.0,
+  "fin": 22.1
+ },
+ {
+  "texto": "1.6.6",
+  "ini": 22.1,
+  "fin": 23.34
+ },
+ {
+  "texto": "dijeron",
+  "ini": 23.34,
+  "fin": 23.88
+ },
+ {
+  "texto": "«Herobrine",
+  "ini": 23.88,
+  "fin": 24.32
+ },
+ {
+  "texto": "eliminado».",
+  "ini": 24.32,
+  "fin": 25.12
+ },
+ {
+  "texto": "Fue",
+  "ini": 25.12,
+  "fin": 25.28
+ },
+ {
+  "texto": "una",
+  "ini": 25.28,
+  "fin": 25.44
+ },
+ {
+  "texto": "broma",
+  "ini": 25.44,
+  "fin": 25.68
+ },
+ {
+  "texto": "que",
+  "ini": 25.68,
+  "fin": 25.84
+ },
+ {
+  "texto": "repitieron",
+  "ini": 25.84,
+  "fin": 26.3
+ },
+ {
+  "texto": "durante",
+  "ini": 26.3,
+  "fin": 26.52
+ },
+ {
+  "texto": "años.",
+  "ini": 26.52,
+  "fin": 26.98
+ },
+ {
+  "texto": "Si",
+  "ini": 26.98,
+  "fin": 27.6
+ },
+ {
+  "texto": "ves",
+  "ini": 27.6,
+  "fin": 27.78
+ },
+ {
+  "texto": "ojos",
+  "ini": 27.78,
+  "fin": 27.96
+ },
+ {
+  "texto": "blancos,",
+  "ini": 27.96,
+  "fin": 28.52
+ },
+ {
+  "texto": "es",
+  "ini": 28.64,
+  "fin": 28.74
+ },
+ {
+  "texto": "solo",
+  "ini": 28.74,
+  "fin": 28.94
+ },
+ {
+  "texto": "un",
+  "ini": 28.94,
+  "fin": 29.06
+ },
+ {
+  "texto": "cuadro.",
+  "ini": 29.06,
+  "fin": 29.46
+ },
+ {
+  "texto": "¿Quieres",
+  "ini": 29.64,
+  "fin": 29.88
+ },
+ {
+  "texto": "otra",
+  "ini": 29.88,
+  "fin": 30.04
+ },
+ {
+  "texto": "leyenda?",
+  "ini": 30.04,
+  "fin": 30.48
+ },
+ {
+  "texto": "Deja",
+  "ini": 30.74,
+  "fin": 30.96
+ },
+ {
+  "texto": "tu",
+  "ini": 30.96,
+  "fin": 31.12
+ },
+ {
+  "texto": "like",
+  "ini": 31.12,
+  "fin": 31.26
+ },
+ {
+  "texto": "y",
+  "ini": 31.26,
+  "fin": 31.42
+ },
+ {
+  "texto": "suscríbete.",
+  "ini": 31.42,
+  "fin": 31.9
+ }
+]
