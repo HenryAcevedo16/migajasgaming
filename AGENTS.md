@@ -208,5 +208,5 @@ ffmpeg -hide_banner -nostats -i Entrega\Herobrine_Short.mp4 -vn -af ebur128=peak
 
 - **Creeper:** terminado.
 - **Herobrine:** terminado y aprobado (versión 4 con los efectos más bajos). El vídeo bueno es el de `Entrega`; `Version4` guarda el anterior, con los efectos altos.
-- **GitHub:** solo `Shorts/Creeper` es un repositorio de Git, y se subió a https://github.com/HenryAcevedo16/migajasgaming. Herobrine no está subido. Trátalo como público.
+- **GitHub (22-12-2026):** el proyecto está subido a https://github.com/HenryAcevedo16/migajasgaming, que es **público**. Allí el Creeper está en la raíz, el Ghast en `Ghast/` y lo demás con las mismas carpetas que en el PC. No se suben `Render`, `node_modules`, los fotogramas de `Episodio01/Remotion/public/planos`, los zips ni archivos de más de 100 MB. En el PC, solo `Shorts/Creeper` es un repositorio de Git y va por detrás de GitHub: para subir algo, usa una copia aparte del repositorio. Los `.blend` guardan el nombre de usuario de Windows: quítalo de la copia antes de subirla.
 - **Siguiente Short:** sin tema elegido.
