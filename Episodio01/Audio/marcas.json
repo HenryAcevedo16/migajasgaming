@@ -1,0 +1,592 @@
+[
+ {
+  "texto": "¿Tú",
+  "ini": 0.0,
+  "fin": 0.1
+ },
+ {
+  "texto": "enfrentarías",
+  "ini": 0.1,
+  "fin": 0.73
+ },
+ {
+  "texto": "a",
+  "ini": 0.73,
+  "fin": 0.76
+ },
+ {
+  "texto": "seis",
+  "ini": 0.76,
+  "fin": 0.96
+ },
+ {
+  "texto": "pistoleros",
+  "ini": 0.96,
+  "fin": 1.47
+ },
+ {
+  "texto": "con",
+  "ini": 1.47,
+  "fin": 1.62
+ },
+ {
+  "texto": "una",
+  "ini": 1.62,
+  "fin": 1.77
+ },
+ {
+  "texto": "sola",
+  "ini": 1.77,
+  "fin": 1.97
+ },
+ {
+  "texto": "bala?",
+  "ini": 1.97,
+  "fin": 2.48
+ },
+ {
+  "texto": "Apareces",
+  "ini": 2.48,
+  "fin": 2.91
+ },
+ {
+  "texto": "en",
+  "ini": 2.91,
+  "fin": 3.04
+ },
+ {
+  "texto": "el",
+  "ini": 3.04,
+  "fin": 3.17
+ },
+ {
+  "texto": "viejo",
+  "ini": 3.17,
+  "fin": 3.5
+ },
+ {
+  "texto": "oeste,",
+  "ini": 3.5,
+  "fin": 3.84
+ },
+ {
+  "texto": "en",
+  "ini": 3.84,
+  "fin": 4.0
+ },
+ {
+  "texto": "mil",
+  "ini": 4.0,
+  "fin": 4.126666666666667
+ },
+ {
+  "texto": "ochocientos",
+  "ini": 4.126666666666667,
+  "fin": 4.591111111111111
+ },
+ {
+  "texto": "noventa",
+  "ini": 4.591111111111111,
+  "fin": 4.886666666666667
+ },
+ {
+  "texto": "y",
+  "ini": 4.886666666666667,
+  "fin": 4.928888888888888
+ },
+ {
+  "texto": "nueve.",
+  "ini": 4.928888888888888,
+  "fin": 5.14
+ },
+ {
+  "texto": "Tienes",
+  "ini": 5.14,
+  "fin": 5.76
+ },
+ {
+  "texto": "un",
+  "ini": 5.76,
+  "fin": 5.88
+ },
+ {
+  "texto": "revólver,",
+  "ini": 5.88,
+  "fin": 6.49
+ },
+ {
+  "texto": "dos",
+  "ini": 6.49,
+  "fin": 6.63
+ },
+ {
+  "texto": "dólares",
+  "ini": 6.63,
+  "fin": 7.04
+ },
+ {
+  "texto": "y",
+  "ini": 7.04,
+  "fin": 7.1
+ },
+ {
+  "texto": "una",
+  "ini": 7.1,
+  "fin": 7.35
+ },
+ {
+  "texto": "recompensa",
+  "ini": 7.35,
+  "fin": 7.86
+ },
+ {
+  "texto": "de",
+  "ini": 7.86,
+  "fin": 7.98
+ },
+ {
+  "texto": "cinco",
+  "ini": 7.98,
+  "fin": 8.24
+ },
+ {
+  "texto": "mil",
+  "ini": 8.24,
+  "fin": 8.37
+ },
+ {
+  "texto": "por",
+  "ini": 8.37,
+  "fin": 8.52
+ },
+ {
+  "texto": "tu",
+  "ini": 8.52,
+  "fin": 8.64
+ },
+ {
+  "texto": "cabeza.",
+  "ini": 8.64,
+  "fin": 9.16
+ },
+ {
+  "texto": "Intentas",
+  "ini": 9.16,
+  "fin": 9.62
+ },
+ {
+  "texto": "escapar,",
+  "ini": 9.62,
+  "fin": 10.26
+ },
+ {
+  "texto": "pero",
+  "ini": 10.26,
+  "fin": 10.5
+ },
+ {
+  "texto": "tu",
+  "ini": 10.5,
+  "fin": 10.7
+ },
+ {
+  "texto": "caballo",
+  "ini": 10.7,
+  "fin": 11.0
+ },
+ {
+  "texto": "cuesta",
+  "ini": 11.0,
+  "fin": 11.36
+ },
+ {
+  "texto": "tres",
+  "ini": 11.36,
+  "fin": 11.6
+ },
+ {
+  "texto": "dólares.",
+  "ini": 11.6,
+  "fin": 12.2
+ },
+ {
+  "texto": "Así",
+  "ini": 12.2,
+  "fin": 12.32
+ },
+ {
+  "texto": "que",
+  "ini": 12.32,
+  "fin": 12.5
+ },
+ {
+  "texto": "decides",
+  "ini": 12.5,
+  "fin": 12.95
+ },
+ {
+  "texto": "rendirte.",
+  "ini": 12.95,
+  "fin": 13.61
+ },
+ {
+  "texto": "Levantas",
+  "ini": 13.61,
+  "fin": 14.06
+ },
+ {
+  "texto": "las",
+  "ini": 14.06,
+  "fin": 14.24
+ },
+ {
+  "texto": "manos",
+  "ini": 14.24,
+  "fin": 14.54
+ },
+ {
+  "texto": "y",
+  "ini": 14.54,
+  "fin": 14.68
+ },
+ {
+  "texto": "descubres",
+  "ini": 14.68,
+  "fin": 15.14
+ },
+ {
+  "texto": "que",
+  "ini": 15.14,
+  "fin": 15.32
+ },
+ {
+  "texto": "puedes",
+  "ini": 15.32,
+  "fin": 15.68
+ },
+ {
+  "texto": "abrir",
+  "ini": 15.68,
+  "fin": 16.08
+ },
+ {
+  "texto": "el",
+  "ini": 16.08,
+  "fin": 16.21
+ },
+ {
+  "texto": "inventario.",
+  "ini": 16.21,
+  "fin": 17.03
+ },
+ {
+  "texto": "¡Y",
+  "ini": 17.03,
+  "fin": 17.12
+ },
+ {
+  "texto": "el",
+  "ini": 17.12,
+  "fin": 17.28
+ },
+ {
+  "texto": "tiempo",
+  "ini": 17.28,
+  "fin": 17.67
+ },
+ {
+  "texto": "se",
+  "ini": 17.67,
+  "fin": 17.73
+ },
+ {
+  "texto": "congela!",
+  "ini": 17.73,
+  "fin": 18.36
+ },
+ {
+  "texto": "Te",
+  "ini": 18.36,
+  "fin": 18.56
+ },
+ {
+  "texto": "comes",
+  "ini": 18.56,
+  "fin": 18.81
+ },
+ {
+  "texto": "diecisiete",
+  "ini": 18.81,
+  "fin": 19.19
+ },
+ {
+  "texto": "latas",
+  "ini": 19.19,
+  "fin": 19.5
+ },
+ {
+  "texto": "de",
+  "ini": 19.5,
+  "fin": 19.63
+ },
+ {
+  "texto": "frijoles,",
+  "ini": 19.63,
+  "fin": 20.25
+ },
+ {
+  "texto": "recuperas",
+  "ini": 20.25,
+  "fin": 20.82
+ },
+ {
+  "texto": "toda",
+  "ini": 20.82,
+  "fin": 21.07
+ },
+ {
+  "texto": "la",
+  "ini": 21.07,
+  "fin": 21.2
+ },
+ {
+  "texto": "vida",
+  "ini": 21.2,
+  "fin": 21.45
+ },
+ {
+  "texto": "y",
+  "ini": 21.45,
+  "fin": 21.66
+ },
+ {
+  "texto": "preparas",
+  "ini": 21.66,
+  "fin": 22.1
+ },
+ {
+  "texto": "tu",
+  "ini": 22.1,
+  "fin": 22.21
+ },
+ {
+  "texto": "mejor",
+  "ini": 22.21,
+  "fin": 22.52
+ },
+ {
+  "texto": "disparo.",
+  "ini": 22.52,
+  "fin": 23.03
+ },
+ {
+  "texto": "Apuntas",
+  "ini": 23.03,
+  "fin": 23.41
+ },
+ {
+  "texto": "al",
+  "ini": 23.41,
+  "fin": 23.52
+ },
+ {
+  "texto": "barril",
+  "ini": 23.52,
+  "fin": 23.84
+ },
+ {
+  "texto": "de",
+  "ini": 23.84,
+  "fin": 23.95
+ },
+ {
+  "texto": "dinamita",
+  "ini": 23.95,
+  "fin": 24.38
+ },
+ {
+  "texto": "que",
+  "ini": 24.38,
+  "fin": 24.54
+ },
+ {
+  "texto": "tienen",
+  "ini": 24.54,
+  "fin": 24.87
+ },
+ {
+  "texto": "detrás.",
+  "ini": 24.87,
+  "fin": 25.34
+ },
+ {
+  "texto": "Disparas.",
+  "ini": 25.34,
+  "fin": 26.0
+ },
+ {
+  "texto": "Explotan",
+  "ini": 26.0,
+  "fin": 26.66
+ },
+ {
+  "texto": "los",
+  "ini": 26.66,
+  "fin": 26.84
+ },
+ {
+  "texto": "seis.",
+  "ini": 26.84,
+  "fin": 27.23
+ },
+ {
+  "texto": "Pero",
+  "ini": 27.23,
+  "fin": 27.46
+ },
+ {
+  "texto": "también",
+  "ini": 27.46,
+  "fin": 27.9
+ },
+ {
+  "texto": "explota",
+  "ini": 27.9,
+  "fin": 28.34
+ },
+ {
+  "texto": "tu",
+  "ini": 28.34,
+  "fin": 28.46
+ },
+ {
+  "texto": "caballo.",
+  "ini": 28.46,
+  "fin": 29.09
+ },
+ {
+  "texto": "Y",
+  "ini": 29.09,
+  "fin": 29.15
+ },
+ {
+  "texto": "justo",
+  "ini": 29.15,
+  "fin": 29.46
+ },
+ {
+  "texto": "entonces",
+  "ini": 29.46,
+  "fin": 29.96
+ },
+ {
+  "texto": "aparece",
+  "ini": 29.96,
+  "fin": 30.4
+ },
+ {
+  "texto": "el",
+  "ini": 30.4,
+  "fin": 30.52
+ },
+ {
+  "texto": "mensaje",
+  "ini": 30.52,
+  "fin": 30.96
+ },
+ {
+  "texto": "que",
+  "ini": 30.96,
+  "fin": 31.22
+ },
+ {
+  "texto": "más",
+  "ini": 31.22,
+  "fin": 31.44
+ },
+ {
+  "texto": "temías.",
+  "ini": 31.44,
+  "fin": 31.88
+ },
+ {
+  "texto": "Última",
+  "ini": 32.1,
+  "fin": 32.33
+ },
+ {
+  "texto": "partida",
+  "ini": 32.33,
+  "fin": 32.73
+ },
+ {
+  "texto": "guardada…",
+  "ini": 32.73,
+  "fin": 33.22
+ },
+ {
+  "texto": "hace",
+  "ini": 33.22,
+  "fin": 33.47
+ },
+ {
+  "texto": "tres",
+  "ini": 33.47,
+  "fin": 33.72
+ },
+ {
+  "texto": "horas.",
+  "ini": 33.72,
+  "fin": 34.21
+ },
+ {
+  "texto": "Mándaselo",
+  "ini": 34.21,
+  "fin": 34.75
+ },
+ {
+  "texto": "a",
+  "ini": 34.75,
+  "fin": 34.81
+ },
+ {
+  "texto": "ese",
+  "ini": 34.81,
+  "fin": 34.99
+ },
+ {
+  "texto": "amigo",
+  "ini": 34.99,
+  "fin": 35.3
+ },
+ {
+  "texto": "que",
+  "ini": 35.3,
+  "fin": 35.48
+ },
+ {
+  "texto": "nunca",
+  "ini": 35.48,
+  "fin": 35.79
+ },
+ {
+  "texto": "guarda",
+  "ini": 35.79,
+  "fin": 36.28
+ },
+ {
+  "texto": "partida",
+  "ini": 36.28,
+  "fin": 36.73
+ },
+ {
+  "texto": "y",
+  "ini": 36.73,
+  "fin": 36.79
+ },
+ {
+  "texto": "pregúntale…",
+  "ini": 36.79,
+  "fin": 37.46
+ }
+]

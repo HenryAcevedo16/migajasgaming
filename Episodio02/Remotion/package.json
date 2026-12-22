@@ -1,0 +1,14 @@
+{
+  "name": "paso-del-cobre",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.jsx",
+    "render": "remotion render index.jsx Episodio02 ../Entrega/Episodio02.mp4 --concurrency=5 --crf=16 --audio-bitrate=192k"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.550",
+    "@remotion/cli": "4.0.550"
+  }
+}
