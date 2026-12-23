@@ -1,0 +1,13 @@
+{
+  "name": "findelmundo-efectos",
+  "private": true,
+  "scripts": {
+    "render": "remotion render index.jsx Efectos public/efectos.mp4 --concurrency=5 --crf=8 --muted"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.550",
+    "@remotion/cli": "4.0.550"
+  }
+}

@@ -9,6 +9,7 @@ Lee este archivo entero antes de tocar nada. Los **Shorts animados** (`Shorts/`)
 - **Hechos:**
   - `Shorts/Creeper`: el creeper iba a ser un cerdo.
   - `Shorts/Herobrine`: el engaño de 2010. Es la **plantilla** para el siguiente: tiene el flujo más completo.
+  - `Shorts/FinDelMundo`: la caminata de 14 años hasta las Far Lands. Es la referencia visual más avanzada.
   - `Ghast`: el sonido del ghast es un gato. Solo está en GitHub, no en `E:\migajas\Shorts`.
 - **La persona decide y publica.** Tú preparas los archivos; no subes nada a YouTube.
 
@@ -76,6 +77,7 @@ migajas/
   Episodio01/             primer episodio (Oeste), con otro método: ver README.md
   Episodio02/Guion/       vídeo largo en curso: guion con escenas y guion.txt
   Shorts/Creeper/         además contiene piezas que Herobrine reutiliza: NO la muevas ni la borres
+  Shorts/FinDelMundo/     mismas carpetas que Herobrine; necesita Herobrine y Creeper
   Shorts/Herobrine/
     guion.txt             texto exacto que lee la voz
     Guion_y_titulo.md     gancho, título, tramos y fuente
@@ -230,13 +232,17 @@ ffmpeg -hide_banner -nostats -i Entrega\Herobrine_Short.mp4 -vn -af ebur128=peak
 | `t("palabra")` falla | La palabra debe ir en minúsculas y como aparece en `palabras.json`; revisa también el número de repetición |
 | El vídeo pesa más de unos 30 MB y no llega al chat del móvil | Envía la copia `_movil` |
 
+**Antes de grabar una voz o publicar**, lee `Privado/Voz.md` (licencia y saldo). La carpeta `Privado/` está solo en el PC: no la subas a GitHub.
+
 ## 8. Estado a 22-12-2026
 
 - **Creeper:** terminado.
 - **Herobrine:** terminado y aprobado (versión 4 con los efectos más bajos). El vídeo bueno es el de `Entrega`; `Version4` guarda el anterior, con los efectos altos.
 - **Ghast:** terminado y subido a GitHub.
-- **Episodio 2 (vídeo largo):** guion escrito, «El mundo de Herobrine existe». Falta que la persona confirme el guion. No hay voz, escena ni montaje.
-- **GitHub (22-12-2026):** el proyecto está subido a https://github.com/HenryAcevedo16/migajasgaming, que es **público**. Allí el Creeper está en la raíz, el Ghast en `Ghast/` y lo demás con las mismas carpetas que en el PC. No se suben `Render`, `node_modules`, los fotogramas de `Episodio01/Remotion/public/planos`, los zips ni archivos de más de 100 MB. En el PC, solo `Shorts/Creeper` es un repositorio de Git y va por detrás de GitHub: para subir algo, usa una copia aparte del repositorio. Los `.blend` guardan el nombre de usuario de Windows: quítalo de la copia antes de subirla.
+- **Episodio 2 (vídeo largo):** guion escrito, «El mundo de Herobrine existe». Guion **aprobado el 22-12-2026**, con tres líneas cambiadas ese día para que no parezca que se juega (el anterior está en `Guion/Version1`): no lo cambies sin permiso. `Episodio02/Scripts/narrar.py` está listo para hacer la voz por capítulos (sin argumentos enseña el coste y no gasta: unos 0,14 $ todo el guion). La persona **aprobó la voz** «Rico anime puech» el 22-12-2026 tras oír una prueba. En `Audio/Pruebas/01` a `10` está todo el guion en **borrador** (modelo gratuito: sirve para probar tiempos, no para el vídeo final). Falta grabar la definitiva. Todavía no hay escena ni montaje.
+- **GitHub (22-12-2026):** el proyecto está subido a https://github.com/HenryAcevedo16/migajasgaming, que es **público**. Allí el Creeper está en la raíz, el Ghast en `Ghast/` y lo demás con las mismas carpetas que en el PC. No se suben `Privado`, `Render`, `node_modules`, los fotogramas de `Episodio01/Remotion/public/planos`, los zips ni archivos de más de 100 MB. En el PC, solo `Shorts/Creeper` es un repositorio de Git y va por detrás de GitHub: para subir algo, usa una copia aparte del repositorio. Los `.blend` guardan el nombre de usuario de Windows: quítalo de la copia antes de subirla.
+- **FinDelMundo** (Short para el 23-12-2026): la persona pidió mejorar la versión 1 (guardada en `Version1`). La versión 2 (en `Version2`) tiene el mismo guion y la misma voz, con 22 planos nuevos. La **versión 3**, en `Entrega`, cambia la apertura (cara a cara y giro de cámara) y pone una sombra oscura detrás de los subtítulos; está **aprobada el 22-12-2026**: no la cambies sin permiso y sin copiarla antes. Está en GitHub sin `Version1`, `Version2` ni los vídeos intermedios de `Remotion/public`. Es la referencia visual más avanzada: textura de píxeles (`pixela`), niebla por plano (`niebla`), viajero que envejece (`caminante(edad=0..3)`) y figura que lo sigue (`eco`). Su `Scripts/render.py` carga solo el plano que toca y es mucho más rápido que `-a`; sirve también para muestras al 40 %. Si Blender avisa de «Shadow buffer full», sube `shadow_pool_size` (aquí 2048): si no, las luces parpadean. Un foco con `bruma` alta se ve como un cuadrado en la niebla: sácalo del encuadre.
+- **Disco11:** historia descartada por la persona. No la retomes.
 - **Siguiente Short:** sin tema elegido.
 
 ## 9. Vídeos largos
@@ -247,6 +253,7 @@ ffmpeg -hide_banner -nostats -i Entrega\Herobrine_Short.mp4 -vn -af ebur128=peak
 - De 8 a 10 minutos, horizontal, 1920x1080 y 30 fps. Mismo estilo oscuro de cubos y misma voz que los Shorts.
 - Dividido en capítulos. Cada uno contesta una pregunta y abre la siguiente.
 - De 5 a 6 escenarios que se reutilizan con otra luz, cámara u objetos.
+- **La persona no juega ni graba partidas.** Todo lo que se ve se recrea en Blender, también las partes en las que «entramos» en un mundo. No pidas capturas del juego y deja claro en pantalla que es una recreación.
 
 ### Guion
 - El original es `EpisodioNN/Guion/Guion_y_escenas.md`: las líneas con `>` son lo que se ve y el resto lo dice la voz. Al final, tras `---`, van las fuentes.
