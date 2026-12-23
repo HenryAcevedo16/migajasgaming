@@ -1,0 +1,1017 @@
+[
+ {
+  "texto": "Pero",
+  "ini": 0.0,
+  "fin": 0.16
+ },
+ {
+  "texto": "en",
+  "ini": 0.16,
+  "fin": 0.3
+ },
+ {
+  "texto": "las",
+  "ini": 0.3,
+  "fin": 0.42
+ },
+ {
+  "texto": "pruebas",
+  "ini": 0.42,
+  "fin": 0.82
+ },
+ {
+  "texto": "había",
+  "ini": 0.82,
+  "fin": 1.1
+ },
+ {
+  "texto": "algo",
+  "ini": 1.1,
+  "fin": 1.36
+ },
+ {
+  "texto": "raro.",
+  "ini": 1.36,
+  "fin": 1.7
+ },
+ {
+  "texto": "El",
+  "ini": 1.86,
+  "fin": 1.98
+ },
+ {
+  "texto": "problema",
+  "ini": 1.98,
+  "fin": 2.3
+ },
+ {
+  "texto": "aparecía",
+  "ini": 2.3,
+  "fin": 2.92
+ },
+ {
+  "texto": "siempre",
+  "ini": 2.92,
+  "fin": 3.2
+ },
+ {
+  "texto": "en",
+  "ini": 3.2,
+  "fin": 3.36
+ },
+ {
+  "texto": "el",
+  "ini": 3.36,
+  "fin": 3.44
+ },
+ {
+  "texto": "mismo",
+  "ini": 3.44,
+  "fin": 3.68
+ },
+ {
+  "texto": "sitio:",
+  "ini": 3.68,
+  "fin": 4.0
+ },
+ {
+  "texto": "el",
+  "ini": 4.2,
+  "fin": 4.34
+ },
+ {
+  "texto": "lado",
+  "ini": 4.34,
+  "fin": 4.5
+ },
+ {
+  "texto": "izquierdo",
+  "ini": 4.5,
+  "fin": 4.92
+ },
+ {
+  "texto": "del",
+  "ini": 4.92,
+  "fin": 5.08
+ },
+ {
+  "texto": "árbol",
+  "ini": 5.08,
+  "fin": 5.32
+ },
+ {
+  "texto": "más",
+  "ini": 5.32,
+  "fin": 5.52
+ },
+ {
+  "texto": "cercano.",
+  "ini": 5.52,
+  "fin": 5.94
+ },
+ {
+  "texto": "Allí",
+  "ini": 6.26,
+  "fin": 6.54
+ },
+ {
+  "texto": "había",
+  "ini": 6.54,
+  "fin": 6.72
+ },
+ {
+  "texto": "una",
+  "ini": 6.72,
+  "fin": 6.94
+ },
+ {
+  "texto": "hoja.",
+  "ini": 6.94,
+  "fin": 7.22
+ },
+ {
+  "texto": "Una",
+  "ini": 7.48,
+  "fin": 7.72
+ },
+ {
+  "texto": "hoja",
+  "ini": 7.72,
+  "fin": 7.94
+ },
+ {
+  "texto": "normal.",
+  "ini": 7.94,
+  "fin": 8.24
+ },
+ {
+  "texto": "Pero",
+  "ini": 8.56,
+  "fin": 8.7
+ },
+ {
+  "texto": "el",
+  "ini": 8.7,
+  "fin": 8.82
+ },
+ {
+  "texto": "juego",
+  "ini": 8.82,
+  "fin": 8.98
+ },
+ {
+  "texto": "tenía",
+  "ini": 8.98,
+  "fin": 9.32
+ },
+ {
+  "texto": "sus",
+  "ini": 9.32,
+  "fin": 9.54
+ },
+ {
+  "texto": "reglas:",
+  "ini": 9.54,
+  "fin": 9.92
+ },
+ {
+  "texto": "si",
+  "ini": 10.14,
+  "fin": 10.28
+ },
+ {
+  "texto": "esa",
+  "ini": 10.28,
+  "fin": 10.44
+ },
+ {
+  "texto": "hoja",
+  "ini": 10.44,
+  "fin": 10.66
+ },
+ {
+  "texto": "existía,",
+  "ini": 10.66,
+  "fin": 11.16
+ },
+ {
+  "texto": "debajo",
+  "ini": 11.32,
+  "fin": 11.6
+ },
+ {
+  "texto": "tenía",
+  "ini": 11.6,
+  "fin": 11.9
+ },
+ {
+  "texto": "que",
+  "ini": 11.9,
+  "fin": 12.06
+ },
+ {
+  "texto": "haber",
+  "ini": 12.06,
+  "fin": 12.2
+ },
+ {
+  "texto": "otras",
+  "ini": 12.2,
+  "fin": 12.5
+ },
+ {
+  "texto": "dos.",
+  "ini": 12.5,
+  "fin": 12.7
+ },
+ {
+  "texto": "Y",
+  "ini": 12.98,
+  "fin": 13.08
+ },
+ {
+  "texto": "en",
+  "ini": 13.08,
+  "fin": 13.18
+ },
+ {
+  "texto": "la",
+  "ini": 13.18,
+  "fin": 13.28
+ },
+ {
+  "texto": "foto",
+  "ini": 13.28,
+  "fin": 13.5
+ },
+ {
+  "texto": "no",
+  "ini": 13.5,
+  "fin": 13.8
+ },
+ {
+  "texto": "estaban.",
+  "ini": 13.8,
+  "fin": 14.12
+ },
+ {
+  "texto": "¿Se",
+  "ini": 14.72,
+  "fin": 14.9
+ },
+ {
+  "texto": "habrían",
+  "ini": 14.9,
+  "fin": 15.18
+ },
+ {
+  "texto": "podrido?",
+  "ini": 15.18,
+  "fin": 15.62
+ },
+ {
+  "texto": "Era",
+  "ini": 15.86,
+  "fin": 16.06
+ },
+ {
+  "texto": "posible,",
+  "ini": 16.06,
+  "fin": 16.48
+ },
+ {
+  "texto": "porque",
+  "ini": 16.78,
+  "fin": 16.96
+ },
+ {
+  "texto": "aquel",
+  "ini": 16.96,
+  "fin": 17.22
+ },
+ {
+  "texto": "error",
+  "ini": 17.22,
+  "fin": 17.46
+ },
+ {
+  "texto": "borraba",
+  "ini": 17.46,
+  "fin": 18.02
+ },
+ {
+  "texto": "hojas.",
+  "ini": 18.02,
+  "fin": 18.34
+ },
+ {
+  "texto": "Miró",
+  "ini": 18.66,
+  "fin": 19.0
+ },
+ {
+  "texto": "sus",
+  "ini": 19.0,
+  "fin": 19.16
+ },
+ {
+  "texto": "pruebas.",
+  "ini": 19.16,
+  "fin": 19.54
+ },
+ {
+  "texto": "Una",
+  "ini": 19.86,
+  "fin": 20.04
+ },
+ {
+  "texto": "de",
+  "ini": 20.04,
+  "fin": 20.18
+ },
+ {
+  "texto": "ellas",
+  "ini": 20.18,
+  "fin": 20.44
+ },
+ {
+  "texto": "había",
+  "ini": 20.44,
+  "fin": 20.76
+ },
+ {
+  "texto": "desaparecido",
+  "ini": 20.76,
+  "fin": 21.4
+ },
+ {
+  "texto": "3",
+  "ini": 21.4,
+  "fin": 21.64
+ },
+ {
+  "texto": "veces",
+  "ini": 21.64,
+  "fin": 21.96
+ },
+ {
+  "texto": "entre",
+  "ini": 21.96,
+  "fin": 22.28
+ },
+ {
+  "texto": "muchos",
+  "ini": 22.28,
+  "fin": 22.54
+ },
+ {
+  "texto": "miles",
+  "ini": 22.54,
+  "fin": 22.82
+ },
+ {
+  "texto": "de",
+  "ini": 22.82,
+  "fin": 23.04
+ },
+ {
+  "texto": "árboles.",
+  "ini": 23.04,
+  "fin": 23.36
+ },
+ {
+  "texto": "La",
+  "ini": 23.68,
+  "fin": 23.88
+ },
+ {
+  "texto": "otra,",
+  "ini": 23.88,
+  "fin": 24.14
+ },
+ {
+  "texto": "nunca.",
+  "ini": 24.14,
+  "fin": 24.58
+ },
+ {
+  "texto": "Llevaba",
+  "ini": 25.04,
+  "fin": 25.4
+ },
+ {
+  "texto": "4",
+  "ini": 25.4,
+  "fin": 25.64
+ },
+ {
+  "texto": "meses",
+  "ini": 25.64,
+  "fin": 25.96
+ },
+ {
+  "texto": "dudando",
+  "ini": 25.96,
+  "fin": 26.4
+ },
+ {
+  "texto": "de",
+  "ini": 26.4,
+  "fin": 26.58
+ },
+ {
+  "texto": "su",
+  "ini": 26.58,
+  "fin": 26.7
+ },
+ {
+  "texto": "programa.",
+  "ini": 26.7,
+  "fin": 27.04
+ },
+ {
+  "texto": "Y",
+  "ini": 27.38,
+  "fin": 27.5
+ },
+ {
+  "texto": "entonces",
+  "ini": 27.5,
+  "fin": 27.82
+ },
+ {
+  "texto": "se",
+  "ini": 27.82,
+  "fin": 28.2
+ },
+ {
+  "texto": "hizo",
+  "ini": 28.2,
+  "fin": 28.42
+ },
+ {
+  "texto": "otra",
+  "ini": 28.42,
+  "fin": 28.62
+ },
+ {
+  "texto": "pregunta.",
+  "ini": 28.62,
+  "fin": 29.0
+ },
+ {
+  "texto": "¿Y",
+  "ini": 29.560000000000002,
+  "fin": 29.8
+ },
+ {
+  "texto": "si",
+  "ini": 29.8,
+  "fin": 29.92
+ },
+ {
+  "texto": "el",
+  "ini": 29.92,
+  "fin": 30.02
+ },
+ {
+  "texto": "programa",
+  "ini": 30.02,
+  "fin": 30.3
+ },
+ {
+  "texto": "estaba",
+  "ini": 30.3,
+  "fin": 30.62
+ },
+ {
+  "texto": "bien,",
+  "ini": 30.62,
+  "fin": 30.92
+ },
+ {
+  "texto": "y",
+  "ini": 31.2,
+  "fin": 31.26
+ },
+ {
+  "texto": "lo",
+  "ini": 31.26,
+  "fin": 31.36
+ },
+ {
+  "texto": "que",
+  "ini": 31.36,
+  "fin": 31.46
+ },
+ {
+  "texto": "estaba",
+  "ini": 31.46,
+  "fin": 31.68
+ },
+ {
+  "texto": "mal",
+  "ini": 31.68,
+  "fin": 32.0
+ },
+ {
+  "texto": "era",
+  "ini": 32.14,
+  "fin": 32.32
+ },
+ {
+  "texto": "la",
+  "ini": 32.32,
+  "fin": 32.48
+ },
+ {
+  "texto": "foto?",
+  "ini": 32.48,
+  "fin": 32.7
+ },
+ {
+  "texto": "No",
+  "ini": 33.14,
+  "fin": 33.3
+ },
+ {
+  "texto": "trabajaban",
+  "ini": 33.3,
+  "fin": 33.78
+ },
+ {
+  "texto": "con",
+  "ini": 33.78,
+  "fin": 33.94
+ },
+ {
+  "texto": "la",
+  "ini": 33.94,
+  "fin": 34.06
+ },
+ {
+  "texto": "imagen",
+  "ini": 34.06,
+  "fin": 34.28
+ },
+ {
+  "texto": "original.",
+  "ini": 34.28,
+  "fin": 34.68
+ },
+ {
+  "texto": "Trabajaban",
+  "ini": 35.12,
+  "fin": 35.6
+ },
+ {
+  "texto": "con",
+  "ini": 35.6,
+  "fin": 35.84
+ },
+ {
+  "texto": "una",
+  "ini": 35.84,
+  "fin": 36.02
+ },
+ {
+  "texto": "recreación,",
+  "ini": 36.02,
+  "fin": 36.56
+ },
+ {
+  "texto": "copiada",
+  "ini": 36.8,
+  "fin": 37.14
+ },
+ {
+  "texto": "bloque",
+  "ini": 37.14,
+  "fin": 37.48
+ },
+ {
+  "texto": "a",
+  "ini": 37.48,
+  "fin": 37.64
+ },
+ {
+  "texto": "bloque.",
+  "ini": 37.64,
+  "fin": 37.82
+ },
+ {
+  "texto": "Mucha",
+  "ini": 38.22,
+  "fin": 38.56
+ },
+ {
+  "texto": "gente",
+  "ini": 38.56,
+  "fin": 38.78
+ },
+ {
+  "texto": "la",
+  "ini": 38.78,
+  "fin": 39.02
+ },
+ {
+  "texto": "había",
+  "ini": 39.02,
+  "fin": 39.16
+ },
+ {
+  "texto": "revisado",
+  "ini": 39.16,
+  "fin": 39.62
+ },
+ {
+  "texto": "durante",
+  "ini": 39.62,
+  "fin": 39.84
+ },
+ {
+  "texto": "meses,",
+  "ini": 39.84,
+  "fin": 40.28
+ },
+ {
+  "texto": "y",
+  "ini": 40.28,
+  "fin": 40.66
+ },
+ {
+  "texto": "nadie",
+  "ini": 40.66,
+  "fin": 40.88
+ },
+ {
+  "texto": "había",
+  "ini": 40.88,
+  "fin": 41.1
+ },
+ {
+  "texto": "visto",
+  "ini": 41.1,
+  "fin": 41.44
+ },
+ {
+  "texto": "nada.",
+  "ini": 41.44,
+  "fin": 41.7
+ },
+ {
+  "texto": "Volvió",
+  "ini": 42.1,
+  "fin": 42.36
+ },
+ {
+  "texto": "a",
+  "ini": 42.36,
+  "fin": 42.46
+ },
+ {
+  "texto": "la",
+  "ini": 42.46,
+  "fin": 42.5
+ },
+ {
+  "texto": "foto",
+  "ini": 42.5,
+  "fin": 42.7
+ },
+ {
+  "texto": "de",
+  "ini": 42.7,
+  "fin": 42.86
+ },
+ {
+  "texto": "2010.",
+  "ini": 42.86,
+  "fin": 43.34
+ },
+ {
+  "texto": "Acercó",
+  "ini": 43.98,
+  "fin": 44.44
+ },
+ {
+  "texto": "la",
+  "ini": 44.44,
+  "fin": 44.54
+ },
+ {
+  "texto": "imagen",
+  "ini": 44.54,
+  "fin": 44.84
+ },
+ {
+  "texto": "todo",
+  "ini": 44.84,
+  "fin": 45.08
+ },
+ {
+  "texto": "lo",
+  "ini": 45.08,
+  "fin": 45.26
+ },
+ {
+  "texto": "que",
+  "ini": 45.26,
+  "fin": 45.38
+ },
+ {
+  "texto": "pudo.",
+  "ini": 45.38,
+  "fin": 45.68
+ },
+ {
+  "texto": "Y",
+  "ini": 45.94,
+  "fin": 46.0
+ },
+ {
+  "texto": "ahí",
+  "ini": 46.0,
+  "fin": 46.12
+ },
+ {
+  "texto": "estaban.",
+  "ini": 46.12,
+  "fin": 46.56
+ },
+ {
+  "texto": "Unos",
+  "ini": 46.86,
+  "fin": 47.14
+ },
+ {
+  "texto": "pocos",
+  "ini": 47.14,
+  "fin": 47.44
+ },
+ {
+  "texto": "píxeles",
+  "ini": 47.44,
+  "fin": 47.8
+ },
+ {
+  "texto": "blancos.",
+  "ini": 47.8,
+  "fin": 48.28
+ },
+ {
+  "texto": "No",
+  "ini": 48.5,
+  "fin": 48.7
+ },
+ {
+  "texto": "era",
+  "ini": 48.7,
+  "fin": 48.84
+ },
+ {
+  "texto": "una",
+  "ini": 48.84,
+  "fin": 49.02
+ },
+ {
+  "texto": "hoja.",
+  "ini": 49.02,
+  "fin": 49.32
+ },
+ {
+  "texto": "Era",
+  "ini": 49.54,
+  "fin": 49.74
+ },
+ {
+  "texto": "un",
+  "ini": 49.74,
+  "fin": 49.9
+ },
+ {
+  "texto": "hueco.",
+  "ini": 49.9,
+  "fin": 50.2
+ },
+ {
+  "texto": "Alguien,",
+  "ini": 50.56,
+  "fin": 50.92
+ },
+ {
+  "texto": "al",
+  "ini": 50.92,
+  "fin": 51.14
+ },
+ {
+  "texto": "copiar",
+  "ini": 51.14,
+  "fin": 51.44
+ },
+ {
+  "texto": "la",
+  "ini": 51.44,
+  "fin": 51.6
+ },
+ {
+  "texto": "foto,",
+  "ini": 51.6,
+  "fin": 51.86
+ },
+ {
+  "texto": "había",
+  "ini": 52.08,
+  "fin": 52.3
+ },
+ {
+  "texto": "rellenado",
+  "ini": 52.3,
+  "fin": 52.8
+ },
+ {
+  "texto": "ese",
+  "ini": 52.8,
+  "fin": 52.98
+ },
+ {
+  "texto": "hueco",
+  "ini": 52.98,
+  "fin": 53.3
+ },
+ {
+  "texto": "con",
+  "ini": 53.3,
+  "fin": 53.54
+ },
+ {
+  "texto": "una",
+  "ini": 53.54,
+  "fin": 53.72
+ },
+ {
+  "texto": "hoja",
+  "ini": 53.72,
+  "fin": 53.96
+ },
+ {
+  "texto": "que",
+  "ini": 53.96,
+  "fin": 54.1
+ },
+ {
+  "texto": "nunca",
+  "ini": 54.1,
+  "fin": 54.26
+ },
+ {
+  "texto": "existió.",
+  "ini": 54.26,
+  "fin": 54.82
+ },
+ {
+  "texto": "Y",
+  "ini": 55.08,
+  "fin": 55.2
+ },
+ {
+  "texto": "ahora",
+  "ini": 55.2,
+  "fin": 55.4
+ },
+ {
+  "texto": "viene",
+  "ini": 55.4,
+  "fin": 55.62
+ },
+ {
+  "texto": "lo",
+  "ini": 55.62,
+  "fin": 55.84
+ },
+ {
+  "texto": "que",
+  "ini": 55.84,
+  "fin": 55.96
+ },
+ {
+  "texto": "más",
+  "ini": 55.96,
+  "fin": 56.14
+ },
+ {
+  "texto": "duele:",
+  "ini": 56.14,
+  "fin": 56.46
+ },
+ {
+  "texto": "su",
+  "ini": 56.68,
+  "fin": 56.78
+ },
+ {
+  "texto": "programa",
+  "ini": 56.78,
+  "fin": 57.16
+ },
+ {
+  "texto": "ya",
+  "ini": 57.16,
+  "fin": 57.52
+ },
+ {
+  "texto": "funcionaba",
+  "ini": 57.52,
+  "fin": 58.02
+ },
+ {
+  "texto": "en",
+  "ini": 58.02,
+  "fin": 58.14
+ },
+ {
+  "texto": "septiembre.",
+  "ini": 58.14,
+  "fin": 58.58
+ },
+ {
+  "texto": "Pasó",
+  "ini": 58.58,
+  "fin": 59.42
+ },
+ {
+  "texto": "meses",
+  "ini": 59.42,
+  "fin": 59.64
+ },
+ {
+  "texto": "buscando",
+  "ini": 59.64,
+  "fin": 60.0
+ },
+ {
+  "texto": "un",
+  "ini": 60.0,
+  "fin": 60.28
+ },
+ {
+  "texto": "fallo",
+  "ini": 60.28,
+  "fin": 60.6
+ },
+ {
+  "texto": "que",
+  "ini": 60.6,
+  "fin": 60.72
+ },
+ {
+  "texto": "no",
+  "ini": 60.72,
+  "fin": 60.86
+ },
+ {
+  "texto": "estaba",
+  "ini": 60.86,
+  "fin": 61.06
+ },
+ {
+  "texto": "en",
+  "ini": 61.06,
+  "fin": 61.2
+ },
+ {
+  "texto": "su",
+  "ini": 61.2,
+  "fin": 61.3
+ },
+ {
+  "texto": "programa.",
+  "ini": 61.3,
+  "fin": 61.66
+ },
+ {
+  "texto": "Estaba",
+  "ini": 61.96,
+  "fin": 62.32
+ },
+ {
+  "texto": "en",
+  "ini": 62.32,
+  "fin": 62.44
+ },
+ {
+  "texto": "una",
+  "ini": 62.44,
+  "fin": 62.6
+ },
+ {
+  "texto": "sola",
+  "ini": 62.6,
+  "fin": 62.84
+ },
+ {
+  "texto": "hoja.",
+  "ini": 62.84,
+  "fin": 63.22
+ }
+]

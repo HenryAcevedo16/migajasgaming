@@ -1,0 +1,638 @@
+[
+ {
+  "i": 0,
+  "texto": "Tu",
+  "ini": 0.0,
+  "fin": 0.12
+ },
+ {
+  "i": 1,
+  "texto": "Minecraft",
+  "ini": 0.12,
+  "fin": 0.32
+ },
+ {
+  "i": 2,
+  "texto": "nunca",
+  "ini": 0.32,
+  "fin": 0.68
+ },
+ {
+  "i": 3,
+  "texto": "tuvo",
+  "ini": 0.68,
+  "fin": 0.96
+ },
+ {
+  "i": 4,
+  "texto": "a",
+  "ini": 0.96,
+  "fin": 1.004
+ },
+ {
+  "i": 5,
+  "texto": "Herobrine,",
+  "ini": 1.004,
+  "fin": 1.4
+ },
+ {
+  "i": 6,
+  "texto": "pero",
+  "ini": 1.54,
+  "fin": 1.66
+ },
+ {
+  "i": 7,
+  "texto": "desde",
+  "ini": 1.66,
+  "fin": 1.86
+ },
+ {
+  "i": 8,
+  "texto": "2021",
+  "ini": 1.86,
+  "fin": 2.5
+ },
+ {
+  "i": 9,
+  "texto": "tú",
+  "ini": 2.9,
+  "fin": 2.98
+ },
+ {
+  "i": 10,
+  "texto": "puedes",
+  "ini": 2.98,
+  "fin": 3.22
+ },
+ {
+  "i": 11,
+  "texto": "entrar",
+  "ini": 3.22,
+  "fin": 3.54
+ },
+ {
+  "i": 12,
+  "texto": "en",
+  "ini": 3.54,
+  "fin": 3.72
+ },
+ {
+  "i": 13,
+  "texto": "su",
+  "ini": 3.72,
+  "fin": 3.82
+ },
+ {
+  "i": 14,
+  "texto": "mundo.",
+  "ini": 3.82,
+  "fin": 4.08
+ },
+ {
+  "i": 15,
+  "texto": "¿Por",
+  "ini": 4.3,
+  "fin": 4.38
+ },
+ {
+  "i": 16,
+  "texto": "qué",
+  "ini": 4.38,
+  "fin": 4.5
+ },
+ {
+  "i": 17,
+  "texto": "estuvo",
+  "ini": 4.5,
+  "fin": 4.74
+ },
+ {
+  "i": 18,
+  "texto": "perdido",
+  "ini": 4.74,
+  "fin": 5.14
+ },
+ {
+  "i": 19,
+  "texto": "10",
+  "ini": 5.14,
+  "fin": 5.32
+ },
+ {
+  "i": 20,
+  "texto": "años,",
+  "ini": 5.32,
+  "fin": 5.62
+ },
+ {
+  "i": 21,
+  "texto": "y",
+  "ini": 5.62,
+  "fin": 5.92
+ },
+ {
+  "i": 22,
+  "texto": "cómo",
+  "ini": 5.92,
+  "fin": 6.1
+ },
+ {
+  "i": 23,
+  "texto": "apareció?",
+  "ini": 6.1,
+  "fin": 6.58
+ },
+ {
+  "i": 24,
+  "texto": "Mira",
+  "ini": 6.88,
+  "fin": 7.06
+ },
+ {
+  "i": 25,
+  "texto": "la",
+  "ini": 7.06,
+  "fin": 7.24
+ },
+ {
+  "i": 26,
+  "texto": "foto.",
+  "ini": 7.24,
+  "fin": 7.46
+ },
+ {
+  "i": 27,
+  "texto": "Una",
+  "ini": 7.8,
+  "fin": 7.98
+ },
+ {
+  "i": 28,
+  "texto": "colina.",
+  "ini": 7.98,
+  "fin": 8.38
+ },
+ {
+  "i": 29,
+  "texto": "Dos",
+  "ini": 8.74,
+  "fin": 8.96
+ },
+ {
+  "i": 30,
+  "texto": "árboles",
+  "ini": 8.96,
+  "fin": 9.28
+ },
+ {
+  "i": 31,
+  "texto": "enormes.",
+  "ini": 9.28,
+  "fin": 9.84
+ },
+ {
+  "i": 32,
+  "texto": "Niebla.",
+  "ini": 10.0,
+  "fin": 10.3
+ },
+ {
+  "i": 33,
+  "texto": "Y",
+  "ini": 10.3,
+  "fin": 10.7
+ },
+ {
+  "i": 34,
+  "texto": "al",
+  "ini": 10.78,
+  "fin": 10.82
+ },
+ {
+  "i": 35,
+  "texto": "fondo,",
+  "ini": 10.82,
+  "fin": 11.04
+ },
+ {
+  "i": 36,
+  "texto": "alguien",
+  "ini": 11.28,
+  "fin": 11.48
+ },
+ {
+  "i": 37,
+  "texto": "que",
+  "ini": 11.48,
+  "fin": 11.62
+ },
+ {
+  "i": 38,
+  "texto": "no",
+  "ini": 11.62,
+  "fin": 11.74
+ },
+ {
+  "i": 39,
+  "texto": "debería",
+  "ini": 11.74,
+  "fin": 12.1
+ },
+ {
+  "i": 40,
+  "texto": "estar",
+  "ini": 12.1,
+  "fin": 12.3
+ },
+ {
+  "i": 41,
+  "texto": "ahí.",
+  "ini": 12.3,
+  "fin": 12.58
+ },
+ {
+  "i": 42,
+  "texto": "Él",
+  "ini": 12.86,
+  "fin": 13.04
+ },
+ {
+  "i": 43,
+  "texto": "es",
+  "ini": 13.04,
+  "fin": 13.16
+ },
+ {
+  "i": 44,
+  "texto": "mentira.",
+  "ini": 13.16,
+  "fin": 13.54
+ },
+ {
+  "i": 45,
+  "texto": "Pero",
+  "ini": 13.8,
+  "fin": 13.96
+ },
+ {
+  "i": 46,
+  "texto": "la",
+  "ini": 13.96,
+  "fin": 14.12
+ },
+ {
+  "i": 47,
+  "texto": "colina",
+  "ini": 14.12,
+  "fin": 14.46
+ },
+ {
+  "i": 48,
+  "texto": "es",
+  "ini": 14.46,
+  "fin": 14.62
+ },
+ {
+  "i": 49,
+  "texto": "real.",
+  "ini": 14.62,
+  "fin": 14.88
+ },
+ {
+  "i": 50,
+  "texto": "Los",
+  "ini": 15.56,
+  "fin": 15.74
+ },
+ {
+  "i": 51,
+  "texto": "árboles",
+  "ini": 15.74,
+  "fin": 16.1
+ },
+ {
+  "i": 52,
+  "texto": "son",
+  "ini": 16.1,
+  "fin": 16.36
+ },
+ {
+  "i": 53,
+  "texto": "reales.",
+  "ini": 16.36,
+  "fin": 16.92
+ },
+ {
+  "i": 54,
+  "texto": "Y",
+  "ini": 16.92,
+  "fin": 17.1
+ },
+ {
+  "i": 55,
+  "texto": "ese",
+  "ini": 17.1,
+  "fin": 17.26
+ },
+ {
+  "i": 56,
+  "texto": "lugar",
+  "ini": 17.26,
+  "fin": 17.5
+ },
+ {
+  "i": 57,
+  "texto": "tiene",
+  "ini": 17.5,
+  "fin": 17.74
+ },
+ {
+  "i": 58,
+  "texto": "unas",
+  "ini": 17.74,
+  "fin": 17.92
+ },
+ {
+  "i": 59,
+  "texto": "coordenadas",
+  "ini": 17.92,
+  "fin": 18.36
+ },
+ {
+  "i": 60,
+  "texto": "exactas.",
+  "ini": 18.36,
+  "fin": 19.04
+ },
+ {
+  "i": 61,
+  "texto": "Para",
+  "ini": 19.22,
+  "fin": 19.36
+ },
+ {
+  "i": 62,
+  "texto": "encontrarlo",
+  "ini": 19.36,
+  "fin": 19.98
+ },
+ {
+  "i": 63,
+  "texto": "hubo",
+  "ini": 20.04,
+  "fin": 20.24
+ },
+ {
+  "i": 64,
+  "texto": "que",
+  "ini": 20.24,
+  "fin": 20.34
+ },
+ {
+  "i": 65,
+  "texto": "buscar",
+  "ini": 20.34,
+  "fin": 20.58
+ },
+ {
+  "i": 66,
+  "texto": "entre",
+  "ini": 20.58,
+  "fin": 20.86
+ },
+ {
+  "i": 67,
+  "texto": "281",
+  "ini": 20.86,
+  "fin": 21.92
+ },
+ {
+  "i": 68,
+  "texto": "billones",
+  "ini": 21.92,
+  "fin": 22.3
+ },
+ {
+  "i": 69,
+  "texto": "de",
+  "ini": 22.3,
+  "fin": 22.46
+ },
+ {
+  "i": 70,
+  "texto": "posibilidades.",
+  "ini": 22.46,
+  "fin": 23.12
+ },
+ {
+  "i": 71,
+  "texto": "Y",
+  "ini": 23.12,
+  "fin": 23.46
+ },
+ {
+  "i": 72,
+  "texto": "cuando",
+  "ini": 23.46,
+  "fin": 23.64
+ },
+ {
+  "i": 73,
+  "texto": "el",
+  "ini": 23.64,
+  "fin": 23.8
+ },
+ {
+  "i": 74,
+  "texto": "ordenador",
+  "ini": 23.8,
+  "fin": 24.18
+ },
+ {
+  "i": 75,
+  "texto": "terminó,",
+  "ini": 24.18,
+  "fin": 24.68
+ },
+ {
+  "i": 76,
+  "texto": "la",
+  "ini": 24.86,
+  "fin": 24.9
+ },
+ {
+  "i": 77,
+  "texto": "respuesta",
+  "ini": 24.9,
+  "fin": 25.26
+ },
+ {
+  "i": 78,
+  "texto": "fue",
+  "ini": 25.26,
+  "fin": 25.56
+ },
+ {
+  "i": 79,
+  "texto": "cero.",
+  "ini": 25.56,
+  "fin": 25.86
+ },
+ {
+  "i": 80,
+  "texto": "Hoy",
+  "ini": 26.22,
+  "fin": 26.38
+ },
+ {
+  "i": 81,
+  "texto": "vas",
+  "ini": 26.38,
+  "fin": 26.54
+ },
+ {
+  "i": 82,
+  "texto": "a",
+  "ini": 26.54,
+  "fin": 26.66
+ },
+ {
+  "i": 83,
+  "texto": "ver",
+  "ini": 26.66,
+  "fin": 26.78
+ },
+ {
+  "i": 84,
+  "texto": "cómo",
+  "ini": 26.78,
+  "fin": 26.98
+ },
+ {
+  "i": 85,
+  "texto": "lo",
+  "ini": 26.98,
+  "fin": 27.12
+ },
+ {
+  "i": 86,
+  "texto": "encontraron,",
+  "ini": 27.12,
+  "fin": 27.7
+ },
+ {
+  "i": 87,
+  "texto": "paso",
+  "ini": 27.8,
+  "fin": 28.02
+ },
+ {
+  "i": 88,
+  "texto": "a",
+  "ini": 28.02,
+  "fin": 28.16
+ },
+ {
+  "i": 89,
+  "texto": "paso.",
+  "ini": 28.16,
+  "fin": 28.4
+ },
+ {
+  "i": 90,
+  "texto": "Y",
+  "ini": 28.4,
+  "fin": 29.12
+ },
+ {
+  "i": 91,
+  "texto": "al",
+  "ini": 29.12,
+  "fin": 29.24
+ },
+ {
+  "i": 92,
+  "texto": "final",
+  "ini": 29.24,
+  "fin": 29.5
+ },
+ {
+  "i": 93,
+  "texto": "recrearemos",
+  "ini": 29.5,
+  "fin": 30.06
+ },
+ {
+  "i": 94,
+  "texto": "ese",
+  "ini": 30.06,
+  "fin": 30.28
+ },
+ {
+  "i": 95,
+  "texto": "lugar:",
+  "ini": 30.28,
+  "fin": 30.58
+ },
+ {
+  "i": 96,
+  "texto": "subiremos",
+  "ini": 30.86,
+  "fin": 31.34
+ },
+ {
+  "i": 97,
+  "texto": "a",
+  "ini": 31.34,
+  "fin": 31.42
+ },
+ {
+  "i": 98,
+  "texto": "la",
+  "ini": 31.42,
+  "fin": 31.5
+ },
+ {
+  "i": 99,
+  "texto": "colina",
+  "ini": 31.5,
+  "fin": 31.88
+ },
+ {
+  "i": 100,
+  "texto": "y",
+  "ini": 31.88,
+  "fin": 32.06
+ },
+ {
+  "i": 101,
+  "texto": "miraremos",
+  "ini": 32.06,
+  "fin": 32.5
+ },
+ {
+  "i": 102,
+  "texto": "justo",
+  "ini": 32.5,
+  "fin": 32.78
+ },
+ {
+  "i": 103,
+  "texto": "donde",
+  "ini": 32.78,
+  "fin": 33.0
+ },
+ {
+  "i": 104,
+  "texto": "estaba",
+  "ini": 33.0,
+  "fin": 33.32
+ },
+ {
+  "i": 105,
+  "texto": "él.",
+  "ini": 33.32,
+  "fin": 33.62
+ }
+]

@@ -1,0 +1,787 @@
+[
+ {
+  "texto": "Para",
+  "ini": 0.0,
+  "fin": 0.14
+ },
+ {
+  "texto": "encontrar",
+  "ini": 0.14,
+  "fin": 0.5
+ },
+ {
+  "texto": "un",
+  "ini": 0.5,
+  "fin": 0.74
+ },
+ {
+  "texto": "mundo,",
+  "ini": 0.74,
+  "fin": 1.0
+ },
+ {
+  "texto": "primero",
+  "ini": 1.18,
+  "fin": 1.36
+ },
+ {
+  "texto": "necesitas",
+  "ini": 1.36,
+  "fin": 1.74
+ },
+ {
+  "texto": "saber",
+  "ini": 1.74,
+  "fin": 2.12
+ },
+ {
+  "texto": "en",
+  "ini": 2.12,
+  "fin": 2.32
+ },
+ {
+  "texto": "qué",
+  "ini": 2.32,
+  "fin": 2.4
+ },
+ {
+  "texto": "punto",
+  "ini": 2.4,
+  "fin": 2.64
+ },
+ {
+  "texto": "estaba",
+  "ini": 2.64,
+  "fin": 2.9
+ },
+ {
+  "texto": "el",
+  "ini": 2.9,
+  "fin": 3.08
+ },
+ {
+  "texto": "jugador.",
+  "ini": 3.08,
+  "fin": 3.42
+ },
+ {
+  "texto": "Y",
+  "ini": 3.58,
+  "fin": 3.68
+ },
+ {
+  "texto": "muchas",
+  "ini": 3.68,
+  "fin": 3.9
+ },
+ {
+  "texto": "veces",
+  "ini": 3.9,
+  "fin": 4.24
+ },
+ {
+  "texto": "te",
+  "ini": 4.24,
+  "fin": 4.44
+ },
+ {
+  "texto": "lo",
+  "ini": 4.44,
+  "fin": 4.56
+ },
+ {
+  "texto": "dicen",
+  "ini": 4.56,
+  "fin": 4.74
+ },
+ {
+  "texto": "las",
+  "ini": 4.74,
+  "fin": 4.96
+ },
+ {
+  "texto": "nubes.",
+  "ini": 4.96,
+  "fin": 5.28
+ },
+ {
+  "texto": "En",
+  "ini": 5.46,
+  "fin": 5.58
+ },
+ {
+  "texto": "la",
+  "ini": 5.58,
+  "fin": 5.68
+ },
+ {
+  "texto": "foto",
+  "ini": 5.68,
+  "fin": 5.86
+ },
+ {
+  "texto": "de",
+  "ini": 5.86,
+  "fin": 6.06
+ },
+ {
+  "texto": "Herobrine",
+  "ini": 6.06,
+  "fin": 6.42
+ },
+ {
+  "texto": "no",
+  "ini": 6.42,
+  "fin": 6.54
+ },
+ {
+  "texto": "hay",
+  "ini": 6.54,
+  "fin": 6.62
+ },
+ {
+  "texto": "nubes.",
+  "ini": 6.62,
+  "fin": 6.96
+ },
+ {
+  "texto": "El",
+  "ini": 7.08,
+  "fin": 7.2
+ },
+ {
+  "texto": "jugador",
+  "ini": 7.2,
+  "fin": 7.56
+ },
+ {
+  "texto": "veía",
+  "ini": 7.56,
+  "fin": 7.86
+ },
+ {
+  "texto": "tan",
+  "ini": 7.86,
+  "fin": 8.04
+ },
+ {
+  "texto": "poca",
+  "ini": 8.04,
+  "fin": 8.24
+ },
+ {
+  "texto": "distancia",
+  "ini": 8.24,
+  "fin": 8.66
+ },
+ {
+  "texto": "que",
+  "ini": 8.66,
+  "fin": 8.88
+ },
+ {
+  "texto": "todo",
+  "ini": 8.88,
+  "fin": 9.08
+ },
+ {
+  "texto": "el",
+  "ini": 9.08,
+  "fin": 9.24
+ },
+ {
+  "texto": "fondo",
+  "ini": 9.24,
+  "fin": 9.38
+ },
+ {
+  "texto": "es",
+  "ini": 9.38,
+  "fin": 9.54
+ },
+ {
+  "texto": "niebla.",
+  "ini": 9.54,
+  "fin": 9.78
+ },
+ {
+  "texto": "La",
+  "ini": 9.98,
+  "fin": 10.08
+ },
+ {
+  "texto": "misma",
+  "ini": 10.08,
+  "fin": 10.26
+ },
+ {
+  "texto": "niebla",
+  "ini": 10.26,
+  "fin": 10.6
+ },
+ {
+  "texto": "que",
+  "ini": 10.6,
+  "fin": 10.8
+ },
+ {
+  "texto": "daba",
+  "ini": 10.8,
+  "fin": 10.98
+ },
+ {
+  "texto": "miedo",
+  "ini": 10.98,
+  "fin": 11.24
+ },
+ {
+  "texto": "estaba",
+  "ini": 11.24,
+  "fin": 11.66
+ },
+ {
+  "texto": "tapando",
+  "ini": 11.66,
+  "fin": 12.06
+ },
+ {
+  "texto": "las",
+  "ini": 12.06,
+  "fin": 12.22
+ },
+ {
+  "texto": "pruebas.",
+  "ini": 12.22,
+  "fin": 12.54
+ },
+ {
+  "texto": "Así",
+  "ini": 13.04,
+  "fin": 13.28
+ },
+ {
+  "texto": "que",
+  "ini": 13.28,
+  "fin": 13.44
+ },
+ {
+  "texto": "empezó",
+  "ini": 13.44,
+  "fin": 13.74
+ },
+ {
+  "texto": "a",
+  "ini": 13.74,
+  "fin": 13.8
+ },
+ {
+  "texto": "exprimir",
+  "ini": 13.8,
+  "fin": 14.16
+ },
+ {
+  "texto": "la",
+  "ini": 14.16,
+  "fin": 14.28
+ },
+ {
+  "texto": "imagen",
+  "ini": 14.28,
+  "fin": 14.58
+ },
+ {
+  "texto": "como",
+  "ini": 14.58,
+  "fin": 14.86
+ },
+ {
+  "texto": "si",
+  "ini": 14.86,
+  "fin": 15.0
+ },
+ {
+  "texto": "fuera",
+  "ini": 15.0,
+  "fin": 15.2
+ },
+ {
+  "texto": "la",
+  "ini": 15.2,
+  "fin": 15.34
+ },
+ {
+  "texto": "escena",
+  "ini": 15.34,
+  "fin": 15.6
+ },
+ {
+  "texto": "de",
+  "ini": 15.6,
+  "fin": 15.72
+ },
+ {
+  "texto": "un",
+  "ini": 15.72,
+  "fin": 15.82
+ },
+ {
+  "texto": "crimen.",
+  "ini": 15.82,
+  "fin": 16.16
+ },
+ {
+  "texto": "Primera",
+  "ini": 16.36,
+  "fin": 16.68
+ },
+ {
+  "texto": "pista:",
+  "ini": 16.68,
+  "fin": 16.94
+ },
+ {
+  "texto": "la",
+  "ini": 17.26,
+  "fin": 17.34
+ },
+ {
+  "texto": "tierra.",
+  "ini": 17.34,
+  "fin": 17.56
+ },
+ {
+  "texto": "El",
+  "ini": 17.92,
+  "fin": 18.02
+ },
+ {
+  "texto": "dibujo",
+  "ini": 18.02,
+  "fin": 18.4
+ },
+ {
+  "texto": "de",
+  "ini": 18.4,
+  "fin": 18.46
+ },
+ {
+  "texto": "los",
+  "ini": 18.46,
+  "fin": 18.6
+ },
+ {
+  "texto": "bloques",
+  "ini": 18.6,
+  "fin": 18.88
+ },
+ {
+  "texto": "le",
+  "ini": 18.88,
+  "fin": 19.08
+ },
+ {
+  "texto": "dijo",
+  "ini": 19.08,
+  "fin": 19.3
+ },
+ {
+  "texto": "hacia",
+  "ini": 19.3,
+  "fin": 19.46
+ },
+ {
+  "texto": "dónde",
+  "ini": 19.46,
+  "fin": 19.66
+ },
+ {
+  "texto": "miraba",
+  "ini": 19.66,
+  "fin": 20.02
+ },
+ {
+  "texto": "el",
+  "ini": 20.02,
+  "fin": 20.16
+ },
+ {
+  "texto": "jugador.",
+  "ini": 20.16,
+  "fin": 20.46
+ },
+ {
+  "texto": "Segunda",
+  "ini": 20.7,
+  "fin": 21.06
+ },
+ {
+  "texto": "pista:",
+  "ini": 21.06,
+  "fin": 21.32
+ },
+ {
+  "texto": "la",
+  "ini": 21.64,
+  "fin": 21.72
+ },
+ {
+  "texto": "colina.",
+  "ini": 21.72,
+  "fin": 22.08
+ },
+ {
+  "texto": "El",
+  "ini": 22.36,
+  "fin": 22.46
+ },
+ {
+  "texto": "terreno",
+  "ini": 22.46,
+  "fin": 22.76
+ },
+ {
+  "texto": "antiguo",
+  "ini": 22.76,
+  "fin": 23.2
+ },
+ {
+  "texto": "tenía",
+  "ini": 23.2,
+  "fin": 23.46
+ },
+ {
+  "texto": "pequeños",
+  "ini": 23.46,
+  "fin": 23.9
+ },
+ {
+  "texto": "fallos,",
+  "ini": 23.9,
+  "fin": 24.28
+ },
+ {
+  "texto": "y",
+  "ini": 24.28,
+  "fin": 24.48
+ },
+ {
+  "texto": "esos",
+  "ini": 24.48,
+  "fin": 24.68
+ },
+ {
+  "texto": "fallos",
+  "ini": 24.68,
+  "fin": 25.08
+ },
+ {
+  "texto": "solo",
+  "ini": 25.08,
+  "fin": 25.36
+ },
+ {
+  "texto": "salían",
+  "ini": 25.36,
+  "fin": 25.7
+ },
+ {
+  "texto": "en",
+  "ini": 25.7,
+  "fin": 25.86
+ },
+ {
+  "texto": "posiciones",
+  "ini": 25.86,
+  "fin": 26.26
+ },
+ {
+  "texto": "concretas.",
+  "ini": 26.26,
+  "fin": 26.96
+ },
+ {
+  "texto": "De",
+  "ini": 26.96,
+  "fin": 27.56
+ },
+ {
+  "texto": "256",
+  "ini": 27.56,
+  "fin": 28.24
+ },
+ {
+  "texto": "formas",
+  "ini": 28.24,
+  "fin": 28.9
+ },
+ {
+  "texto": "de",
+  "ini": 28.9,
+  "fin": 29.08
+ },
+ {
+  "texto": "colocar",
+  "ini": 29.08,
+  "fin": 29.36
+ },
+ {
+  "texto": "el",
+  "ini": 29.36,
+  "fin": 29.56
+ },
+ {
+  "texto": "mapa,",
+  "ini": 29.56,
+  "fin": 29.76
+ },
+ {
+  "texto": "quedaron",
+  "ini": 29.76,
+  "fin": 30.24
+ },
+ {
+  "texto": "16.",
+  "ini": 30.24,
+  "fin": 30.68
+ },
+ {
+  "texto": "Tercera",
+  "ini": 30.96,
+  "fin": 31.3
+ },
+ {
+  "texto": "pista:",
+  "ini": 31.3,
+  "fin": 31.5
+ },
+ {
+  "texto": "los",
+  "ini": 31.86,
+  "fin": 31.96
+ },
+ {
+  "texto": "árboles.",
+  "ini": 31.96,
+  "fin": 32.38
+ },
+ {
+  "texto": "Uno",
+  "ini": 32.6,
+  "fin": 32.76
+ },
+ {
+  "texto": "grande",
+  "ini": 32.76,
+  "fin": 33.06
+ },
+ {
+  "texto": "y",
+  "ini": 33.06,
+  "fin": 33.24
+ },
+ {
+  "texto": "uno",
+  "ini": 33.24,
+  "fin": 33.36
+ },
+ {
+  "texto": "pequeño",
+  "ini": 33.36,
+  "fin": 33.68
+ },
+ {
+  "texto": "no",
+  "ini": 33.68,
+  "fin": 33.98
+ },
+ {
+  "texto": "podían",
+  "ini": 33.98,
+  "fin": 34.3
+ },
+ {
+  "texto": "nacer",
+  "ini": 34.3,
+  "fin": 34.54
+ },
+ {
+  "texto": "en",
+  "ini": 34.54,
+  "fin": 34.7
+ },
+ {
+  "texto": "el",
+  "ini": 34.7,
+  "fin": 34.78
+ },
+ {
+  "texto": "mismo",
+  "ini": 34.78,
+  "fin": 34.96
+ },
+ {
+  "texto": "trozo",
+  "ini": 34.96,
+  "fin": 35.3
+ },
+ {
+  "texto": "de",
+  "ini": 35.3,
+  "fin": 35.42
+ },
+ {
+  "texto": "mapa.",
+  "ini": 35.42,
+  "fin": 35.62
+ },
+ {
+  "texto": "De",
+  "ini": 35.94,
+  "fin": 36.02
+ },
+ {
+  "texto": "16,",
+  "ini": 36.02,
+  "fin": 36.5
+ },
+ {
+  "texto": "quedaron",
+  "ini": 36.5,
+  "fin": 36.96
+ },
+ {
+  "texto": "8.",
+  "ini": 36.96,
+  "fin": 37.2
+ },
+ {
+  "texto": "Y",
+  "ini": 37.46,
+  "fin": 37.56
+ },
+ {
+  "texto": "luego",
+  "ini": 37.56,
+  "fin": 37.74
+ },
+ {
+  "texto": "hizo",
+  "ini": 37.74,
+  "fin": 38.0
+ },
+ {
+  "texto": "una",
+  "ini": 38.0,
+  "fin": 38.16
+ },
+ {
+  "texto": "apuesta.",
+  "ini": 38.16,
+  "fin": 38.52
+ },
+ {
+  "texto": "Supuso",
+  "ini": 39.14,
+  "fin": 39.56
+ },
+ {
+  "texto": "que",
+  "ini": 39.56,
+  "fin": 39.7
+ },
+ {
+  "texto": "el",
+  "ini": 39.7,
+  "fin": 39.78
+ },
+ {
+  "texto": "jugador",
+  "ini": 39.78,
+  "fin": 40.12
+ },
+ {
+  "texto": "acababa",
+  "ini": 40.12,
+  "fin": 40.5
+ },
+ {
+  "texto": "de",
+  "ini": 40.5,
+  "fin": 40.64
+ },
+ {
+  "texto": "empezar,",
+  "ini": 40.64,
+  "fin": 40.92
+ },
+ {
+  "texto": "así",
+  "ini": 41.12,
+  "fin": 41.28
+ },
+ {
+  "texto": "que",
+  "ini": 41.28,
+  "fin": 41.42
+ },
+ {
+  "texto": "no",
+  "ini": 41.42,
+  "fin": 41.54
+ },
+ {
+  "texto": "podía",
+  "ini": 41.54,
+  "fin": 41.74
+ },
+ {
+  "texto": "estar",
+  "ini": 41.74,
+  "fin": 41.98
+ },
+ {
+  "texto": "muy",
+  "ini": 41.98,
+  "fin": 42.16
+ },
+ {
+  "texto": "lejos",
+  "ini": 42.16,
+  "fin": 42.46
+ },
+ {
+  "texto": "del",
+  "ini": 42.46,
+  "fin": 42.64
+ },
+ {
+  "texto": "centro",
+  "ini": 42.64,
+  "fin": 42.88
+ },
+ {
+  "texto": "del",
+  "ini": 42.88,
+  "fin": 43.08
+ },
+ {
+  "texto": "mundo.",
+  "ini": 43.08,
+  "fin": 43.34
+ },
+ {
+  "texto": "Recuerda",
+  "ini": 43.64,
+  "fin": 44.08
+ },
+ {
+  "texto": "esa",
+  "ini": 44.08,
+  "fin": 44.24
+ },
+ {
+  "texto": "apuesta.",
+  "ini": 44.24,
+  "fin": 44.6
+ }
+]

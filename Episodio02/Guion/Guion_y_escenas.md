@@ -18,7 +18,7 @@ Mira la foto. Una colina. Dos árboles enormes. Niebla. Y al fondo, alguien que 
 
 Para encontrarlo hubo que buscar entre 281 billones de posibilidades. Y cuando el ordenador terminó, la respuesta fue cero.
 
-Hoy vamos a repetir esa búsqueda. Y al final entraremos en ese mundo, subiremos a la colina y miraremos justo donde estaba él.
+Hoy vas a ver cómo lo encontraron, paso a paso. Y al final recrearemos ese lugar: subiremos a la colina y miraremos justo donde estaba él.
 
 ## 2. La foto
 
@@ -222,11 +222,11 @@ Con ese árbol probó todas las posiciones cercanas al centro del mundo, y compa
 
 > Pantalla negra. Se escribe la semilla: 478868574082066804. Debajo: Alpha 1.0.16_02. El mundo se carga.
 
-Ahora te toca a ti. La semilla está en la descripción. Necesitas la misma versión antigua, y allí no se puede escribir la semilla, así que se entra con un mundo ya preparado.
+¿Y cómo es ese lugar? Lo hemos recreado para ti. Si quieres ir al de verdad, la semilla está en la descripción. Necesitas la misma versión antigua y un mundo ya preparado.
 
 > Primera persona. Pasos sobre la hierba. Niebla. Aparecen los dos árboles.
 
-Cargas el mundo. Caminas entre la niebla. Y de repente reconoces los árboles.
+Imagina que cargas el mundo. Caminas entre la niebla. Y de repente reconoces los árboles.
 
 La tierra a tus pies. Los dos troncos. La colina. Es la foto. Estás dentro de la foto. Y si te colocas en el punto exacto y miras en la misma dirección, todo vuelve a su sitio, como hace más de 10 años.
 

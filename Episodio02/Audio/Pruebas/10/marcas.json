@@ -1,0 +1,1002 @@
+[
+ {
+  "texto": "¿Y",
+  "ini": 0.0,
+  "fin": 0.14
+ },
+ {
+  "texto": "cómo",
+  "ini": 0.14,
+  "fin": 0.32
+ },
+ {
+  "texto": "es",
+  "ini": 0.32,
+  "fin": 0.48
+ },
+ {
+  "texto": "ese",
+  "ini": 0.48,
+  "fin": 0.6
+ },
+ {
+  "texto": "lugar?",
+  "ini": 0.6,
+  "fin": 0.86
+ },
+ {
+  "texto": "Lo",
+  "ini": 1.1,
+  "fin": 1.24
+ },
+ {
+  "texto": "hemos",
+  "ini": 1.24,
+  "fin": 1.4
+ },
+ {
+  "texto": "recreado",
+  "ini": 1.4,
+  "fin": 1.84
+ },
+ {
+  "texto": "para",
+  "ini": 1.84,
+  "fin": 2.06
+ },
+ {
+  "texto": "ti.",
+  "ini": 2.06,
+  "fin": 2.24
+ },
+ {
+  "texto": "Si",
+  "ini": 2.42,
+  "fin": 2.5
+ },
+ {
+  "texto": "quieres",
+  "ini": 2.5,
+  "fin": 2.74
+ },
+ {
+  "texto": "ir",
+  "ini": 2.74,
+  "fin": 2.88
+ },
+ {
+  "texto": "al",
+  "ini": 2.88,
+  "fin": 3.0
+ },
+ {
+  "texto": "de",
+  "ini": 3.0,
+  "fin": 3.1
+ },
+ {
+  "texto": "verdad,",
+  "ini": 3.1,
+  "fin": 3.36
+ },
+ {
+  "texto": "la",
+  "ini": 3.54,
+  "fin": 3.62
+ },
+ {
+  "texto": "semilla",
+  "ini": 3.62,
+  "fin": 3.94
+ },
+ {
+  "texto": "está",
+  "ini": 3.94,
+  "fin": 4.16
+ },
+ {
+  "texto": "en",
+  "ini": 4.16,
+  "fin": 4.28
+ },
+ {
+  "texto": "la",
+  "ini": 4.28,
+  "fin": 4.34
+ },
+ {
+  "texto": "descripción.",
+  "ini": 4.34,
+  "fin": 4.86
+ },
+ {
+  "texto": "Necesitas",
+  "ini": 5.1,
+  "fin": 5.5
+ },
+ {
+  "texto": "la",
+  "ini": 5.5,
+  "fin": 5.68
+ },
+ {
+  "texto": "misma",
+  "ini": 5.68,
+  "fin": 5.84
+ },
+ {
+  "texto": "versión",
+  "ini": 5.84,
+  "fin": 6.18
+ },
+ {
+  "texto": "antigua",
+  "ini": 6.18,
+  "fin": 6.68
+ },
+ {
+  "texto": "y",
+  "ini": 6.68,
+  "fin": 6.84
+ },
+ {
+  "texto": "un",
+  "ini": 6.84,
+  "fin": 6.96
+ },
+ {
+  "texto": "mundo",
+  "ini": 6.96,
+  "fin": 7.14
+ },
+ {
+  "texto": "ya",
+  "ini": 7.14,
+  "fin": 7.34
+ },
+ {
+  "texto": "preparado.",
+  "ini": 7.34,
+  "fin": 7.88
+ },
+ {
+  "texto": "Imagina",
+  "ini": 8.22,
+  "fin": 8.62
+ },
+ {
+  "texto": "que",
+  "ini": 8.62,
+  "fin": 8.76
+ },
+ {
+  "texto": "cargas",
+  "ini": 8.76,
+  "fin": 9.08
+ },
+ {
+  "texto": "el",
+  "ini": 9.08,
+  "fin": 9.26
+ },
+ {
+  "texto": "mundo.",
+  "ini": 9.26,
+  "fin": 9.48
+ },
+ {
+  "texto": "Caminas",
+  "ini": 9.76,
+  "fin": 10.06
+ },
+ {
+  "texto": "entre",
+  "ini": 10.06,
+  "fin": 10.34
+ },
+ {
+  "texto": "la",
+  "ini": 10.34,
+  "fin": 10.5
+ },
+ {
+  "texto": "niebla.",
+  "ini": 10.5,
+  "fin": 10.78
+ },
+ {
+  "texto": "Y",
+  "ini": 10.78,
+  "fin": 11.1
+ },
+ {
+  "texto": "de",
+  "ini": 11.1,
+  "fin": 11.24
+ },
+ {
+  "texto": "repente",
+  "ini": 11.24,
+  "fin": 11.54
+ },
+ {
+  "texto": "reconoces",
+  "ini": 11.54,
+  "fin": 12.12
+ },
+ {
+  "texto": "los",
+  "ini": 12.12,
+  "fin": 12.28
+ },
+ {
+  "texto": "árboles.",
+  "ini": 12.28,
+  "fin": 12.66
+ },
+ {
+  "texto": "La",
+  "ini": 13.1,
+  "fin": 13.26
+ },
+ {
+  "texto": "tierra",
+  "ini": 13.26,
+  "fin": 13.54
+ },
+ {
+  "texto": "a",
+  "ini": 13.54,
+  "fin": 13.68
+ },
+ {
+  "texto": "tus",
+  "ini": 13.68,
+  "fin": 13.78
+ },
+ {
+  "texto": "pies.",
+  "ini": 13.78,
+  "fin": 14.02
+ },
+ {
+  "texto": "Los",
+  "ini": 14.66,
+  "fin": 14.82
+ },
+ {
+  "texto": "dos",
+  "ini": 14.82,
+  "fin": 15.02
+ },
+ {
+  "texto": "troncos.",
+  "ini": 15.02,
+  "fin": 15.42
+ },
+ {
+  "texto": "La",
+  "ini": 15.74,
+  "fin": 15.84
+ },
+ {
+  "texto": "colina.",
+  "ini": 15.84,
+  "fin": 16.2
+ },
+ {
+  "texto": "Es",
+  "ini": 16.42,
+  "fin": 16.58
+ },
+ {
+  "texto": "la",
+  "ini": 16.58,
+  "fin": 16.72
+ },
+ {
+  "texto": "foto.",
+  "ini": 16.72,
+  "fin": 16.96
+ },
+ {
+  "texto": "Estás",
+  "ini": 17.26,
+  "fin": 17.52
+ },
+ {
+  "texto": "dentro",
+  "ini": 17.52,
+  "fin": 17.8
+ },
+ {
+  "texto": "de",
+  "ini": 17.8,
+  "fin": 17.96
+ },
+ {
+  "texto": "la",
+  "ini": 17.96,
+  "fin": 18.06
+ },
+ {
+  "texto": "foto.",
+  "ini": 18.06,
+  "fin": 18.3
+ },
+ {
+  "texto": "Y",
+  "ini": 18.62,
+  "fin": 18.7
+ },
+ {
+  "texto": "si",
+  "ini": 18.7,
+  "fin": 18.8
+ },
+ {
+  "texto": "te",
+  "ini": 18.8,
+  "fin": 18.9
+ },
+ {
+  "texto": "colocas",
+  "ini": 18.9,
+  "fin": 19.3
+ },
+ {
+  "texto": "en",
+  "ini": 19.3,
+  "fin": 19.42
+ },
+ {
+  "texto": "el",
+  "ini": 19.42,
+  "fin": 19.52
+ },
+ {
+  "texto": "punto",
+  "ini": 19.52,
+  "fin": 19.68
+ },
+ {
+  "texto": "exacto",
+  "ini": 19.68,
+  "fin": 20.26
+ },
+ {
+  "texto": "y",
+  "ini": 20.26,
+  "fin": 20.4
+ },
+ {
+  "texto": "miras",
+  "ini": 20.4,
+  "fin": 20.66
+ },
+ {
+  "texto": "en",
+  "ini": 20.66,
+  "fin": 20.78
+ },
+ {
+  "texto": "la",
+  "ini": 20.78,
+  "fin": 20.86
+ },
+ {
+  "texto": "misma",
+  "ini": 20.86,
+  "fin": 21.04
+ },
+ {
+  "texto": "dirección,",
+  "ini": 21.04,
+  "fin": 21.52
+ },
+ {
+  "texto": "todo",
+  "ini": 21.74,
+  "fin": 21.88
+ },
+ {
+  "texto": "vuelve",
+  "ini": 21.88,
+  "fin": 22.2
+ },
+ {
+  "texto": "a",
+  "ini": 22.2,
+  "fin": 22.3
+ },
+ {
+  "texto": "su",
+  "ini": 22.3,
+  "fin": 22.38
+ },
+ {
+  "texto": "sitio,",
+  "ini": 22.38,
+  "fin": 22.66
+ },
+ {
+  "texto": "como",
+  "ini": 22.66,
+  "fin": 23.04
+ },
+ {
+  "texto": "hace",
+  "ini": 23.04,
+  "fin": 23.26
+ },
+ {
+  "texto": "más",
+  "ini": 23.26,
+  "fin": 23.44
+ },
+ {
+  "texto": "de",
+  "ini": 23.44,
+  "fin": 23.58
+ },
+ {
+  "texto": "10",
+  "ini": 23.58,
+  "fin": 23.76
+ },
+ {
+  "texto": "años.",
+  "ini": 23.76,
+  "fin": 24.06
+ },
+ {
+  "texto": "Aumentas",
+  "ini": 24.42,
+  "fin": 24.82
+ },
+ {
+  "texto": "la",
+  "ini": 24.82,
+  "fin": 24.94
+ },
+ {
+  "texto": "distancia",
+  "ini": 24.94,
+  "fin": 25.3
+ },
+ {
+  "texto": "de",
+  "ini": 25.3,
+  "fin": 25.46
+ },
+ {
+  "texto": "visión,",
+  "ini": 25.46,
+  "fin": 25.84
+ },
+ {
+  "texto": "y",
+  "ini": 25.84,
+  "fin": 26.04
+ },
+ {
+  "texto": "por",
+  "ini": 26.04,
+  "fin": 26.2
+ },
+ {
+  "texto": "primera",
+  "ini": 26.2,
+  "fin": 26.48
+ },
+ {
+  "texto": "vez",
+  "ini": 26.48,
+  "fin": 26.72
+ },
+ {
+  "texto": "se",
+  "ini": 26.72,
+  "fin": 26.86
+ },
+ {
+  "texto": "levanta",
+  "ini": 26.86,
+  "fin": 27.2
+ },
+ {
+  "texto": "la",
+  "ini": 27.2,
+  "fin": 27.32
+ },
+ {
+  "texto": "niebla.",
+  "ini": 27.32,
+  "fin": 27.64
+ },
+ {
+  "texto": "Subes",
+  "ini": 27.98,
+  "fin": 28.26
+ },
+ {
+  "texto": "a",
+  "ini": 28.26,
+  "fin": 28.36
+ },
+ {
+  "texto": "la",
+  "ini": 28.36,
+  "fin": 28.46
+ },
+ {
+  "texto": "colina.",
+  "ini": 28.46,
+  "fin": 28.84
+ },
+ {
+  "texto": "Llegas",
+  "ini": 29.36,
+  "fin": 29.7
+ },
+ {
+  "texto": "al",
+  "ini": 29.7,
+  "fin": 29.86
+ },
+ {
+  "texto": "sitio",
+  "ini": 29.86,
+  "fin": 30.06
+ },
+ {
+  "texto": "exacto",
+  "ini": 30.06,
+  "fin": 30.52
+ },
+ {
+  "texto": "donde",
+  "ini": 30.52,
+  "fin": 30.66
+ },
+ {
+  "texto": "estaba",
+  "ini": 30.66,
+  "fin": 30.98
+ },
+ {
+  "texto": "él.",
+  "ini": 30.98,
+  "fin": 31.26
+ },
+ {
+  "texto": "Te",
+  "ini": 31.48,
+  "fin": 31.56
+ },
+ {
+  "texto": "giras.",
+  "ini": 31.56,
+  "fin": 31.94
+ },
+ {
+  "texto": "Nada.",
+  "ini": 32.28,
+  "fin": 32.5
+ },
+ {
+  "texto": "Aquí",
+  "ini": 32.9,
+  "fin": 33.12
+ },
+ {
+  "texto": "nunca",
+  "ini": 33.12,
+  "fin": 33.26
+ },
+ {
+  "texto": "hubo",
+  "ini": 33.26,
+  "fin": 33.64
+ },
+ {
+  "texto": "nadie.",
+  "ini": 33.64,
+  "fin": 33.88
+ },
+ {
+  "texto": "Todo",
+  "ini": 34.16,
+  "fin": 34.3
+ },
+ {
+  "texto": "lo",
+  "ini": 34.3,
+  "fin": 34.5
+ },
+ {
+  "texto": "que",
+  "ini": 34.5,
+  "fin": 34.6
+ },
+ {
+  "texto": "había",
+  "ini": 34.6,
+  "fin": 34.8
+ },
+ {
+  "texto": "en",
+  "ini": 34.8,
+  "fin": 34.94
+ },
+ {
+  "texto": "aquella",
+  "ini": 34.94,
+  "fin": 35.2
+ },
+ {
+  "texto": "foto",
+  "ini": 35.2,
+  "fin": 35.5
+ },
+ {
+  "texto": "era",
+  "ini": 35.5,
+  "fin": 35.84
+ },
+ {
+  "texto": "real,",
+  "ini": 35.84,
+  "fin": 36.2
+ },
+ {
+  "texto": "menos",
+  "ini": 36.4,
+  "fin": 36.7
+ },
+ {
+  "texto": "lo",
+  "ini": 36.7,
+  "fin": 36.82
+ },
+ {
+  "texto": "único",
+  "ini": 36.82,
+  "fin": 37.04
+ },
+ {
+  "texto": "que",
+  "ini": 37.04,
+  "fin": 37.22
+ },
+ {
+  "texto": "recordamos.",
+  "ini": 37.22,
+  "fin": 37.78
+ },
+ {
+  "texto": "Pero",
+  "ini": 38.08,
+  "fin": 38.3
+ },
+ {
+  "texto": "date",
+  "ini": 38.3,
+  "fin": 38.5
+ },
+ {
+  "texto": "cuenta",
+  "ini": 38.5,
+  "fin": 38.8
+ },
+ {
+  "texto": "de",
+  "ini": 38.8,
+  "fin": 39.02
+ },
+ {
+  "texto": "dónde",
+  "ini": 39.02,
+  "fin": 39.14
+ },
+ {
+  "texto": "estás",
+  "ini": 39.14,
+  "fin": 39.44
+ },
+ {
+  "texto": "mirando.",
+  "ini": 39.44,
+  "fin": 39.84
+ },
+ {
+  "texto": "Ahí",
+  "ini": 40.08,
+  "fin": 40.28
+ },
+ {
+  "texto": "abajo,",
+  "ini": 40.28,
+  "fin": 40.62
+ },
+ {
+  "texto": "en",
+  "ini": 40.94,
+  "fin": 41.04
+ },
+ {
+  "texto": "ese",
+  "ini": 41.04,
+  "fin": 41.2
+ },
+ {
+  "texto": "punto,",
+  "ini": 41.2,
+  "fin": 41.5
+ },
+ {
+  "texto": "sí",
+  "ini": 41.82,
+  "fin": 41.96
+ },
+ {
+  "texto": "hubo",
+  "ini": 41.96,
+  "fin": 42.22
+ },
+ {
+  "texto": "alguien.",
+  "ini": 42.22,
+  "fin": 42.52
+ },
+ {
+  "texto": "La",
+  "ini": 42.84,
+  "fin": 42.98
+ },
+ {
+  "texto": "persona",
+  "ini": 42.98,
+  "fin": 43.3
+ },
+ {
+  "texto": "que",
+  "ini": 43.3,
+  "fin": 43.52
+ },
+ {
+  "texto": "hizo",
+  "ini": 43.52,
+  "fin": 43.72
+ },
+ {
+  "texto": "la",
+  "ini": 43.72,
+  "fin": 43.88
+ },
+ {
+  "texto": "foto.",
+  "ini": 43.88,
+  "fin": 44.12
+ },
+ {
+  "texto": "La",
+  "ini": 44.62,
+  "fin": 44.82
+ },
+ {
+  "texto": "que",
+  "ini": 44.82,
+  "fin": 44.92
+ },
+ {
+  "texto": "inventó",
+  "ini": 44.92,
+  "fin": 45.32
+ },
+ {
+  "texto": "a",
+  "ini": 45.32,
+  "fin": 45.42
+ },
+ {
+  "texto": "Herobrine.",
+  "ini": 45.42,
+  "fin": 45.82
+ },
+ {
+  "texto": "Encontraron",
+  "ini": 46.34,
+  "fin": 46.82
+ },
+ {
+  "texto": "el",
+  "ini": 46.82,
+  "fin": 46.94
+ },
+ {
+  "texto": "árbol.",
+  "ini": 46.94,
+  "fin": 47.22
+ },
+ {
+  "texto": "Encontraron",
+  "ini": 47.58,
+  "fin": 48.06
+ },
+ {
+  "texto": "la",
+  "ini": 48.06,
+  "fin": 48.18
+ },
+ {
+  "texto": "hoja.",
+  "ini": 48.18,
+  "fin": 48.44
+ },
+ {
+  "texto": "Encontraron",
+  "ini": 48.76,
+  "fin": 49.24
+ },
+ {
+  "texto": "el",
+  "ini": 49.24,
+  "fin": 49.36
+ },
+ {
+  "texto": "mundo.",
+  "ini": 49.36,
+  "fin": 49.56
+ },
+ {
+  "texto": "Pero",
+  "ini": 49.82,
+  "fin": 50.0
+ },
+ {
+  "texto": "todavía",
+  "ini": 50.0,
+  "fin": 50.38
+ },
+ {
+  "texto": "no",
+  "ini": 50.38,
+  "fin": 50.52
+ },
+ {
+  "texto": "se",
+  "ini": 50.52,
+  "fin": 50.64
+ },
+ {
+  "texto": "sabe",
+  "ini": 50.64,
+  "fin": 50.84
+ },
+ {
+  "texto": "con",
+  "ini": 50.84,
+  "fin": 51.02
+ },
+ {
+  "texto": "certeza",
+  "ini": 51.02,
+  "fin": 51.34
+ },
+ {
+  "texto": "quién",
+  "ini": 51.34,
+  "fin": 51.68
+ },
+ {
+  "texto": "era.",
+  "ini": 51.68,
+  "fin": 52.02
+ },
+ {
+  "texto": "El",
+  "ini": 52.24,
+  "fin": 52.4
+ },
+ {
+  "texto": "mundo",
+  "ini": 52.4,
+  "fin": 52.6
+ },
+ {
+  "texto": "de",
+  "ini": 52.6,
+  "fin": 52.78
+ },
+ {
+  "texto": "Herobrine",
+  "ini": 52.78,
+  "fin": 53.18
+ },
+ {
+  "texto": "ya",
+  "ini": 53.18,
+  "fin": 53.42
+ },
+ {
+  "texto": "no",
+  "ini": 53.42,
+  "fin": 53.54
+ },
+ {
+  "texto": "está",
+  "ini": 53.54,
+  "fin": 53.72
+ },
+ {
+  "texto": "perdido.",
+  "ini": 53.72,
+  "fin": 54.16
+ },
+ {
+  "texto": "Su",
+  "ini": 54.42,
+  "fin": 54.54
+ },
+ {
+  "texto": "creador,",
+  "ini": 54.54,
+  "fin": 54.92
+ },
+ {
+  "texto": "sí.",
+  "ini": 54.92,
+  "fin": 55.22
+ },
+ {
+  "texto": "¿Quieres",
+  "ini": 55.68,
+  "fin": 55.96
+ },
+ {
+  "texto": "que",
+  "ini": 55.96,
+  "fin": 56.06
+ },
+ {
+  "texto": "busquemos",
+  "ini": 56.06,
+  "fin": 56.42
+ },
+ {
+  "texto": "otra",
+  "ini": 56.42,
+  "fin": 56.66
+ },
+ {
+  "texto": "leyenda?",
+  "ini": 56.66,
+  "fin": 57.08
+ },
+ {
+  "texto": "Deja",
+  "ini": 57.08,
+  "fin": 57.66
+ },
+ {
+  "texto": "tu",
+  "ini": 57.66,
+  "fin": 57.8
+ },
+ {
+  "texto": "like",
+  "ini": 57.8,
+  "fin": 58.02
+ },
+ {
+  "texto": "y",
+  "ini": 58.02,
+  "fin": 58.26
+ },
+ {
+  "texto": "suscríbete.",
+  "ini": 58.26,
+  "fin": 58.82
+ }
+]
